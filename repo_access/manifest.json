@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T22:13:10Z",
+  "updated_utc": "2026-11-28T22:17:42Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T221740Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-28T22:17:40Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/692",
+      "detail": "branch=feat/kan-132-goal-ticket-terminal changes=5"
+    },
     {
       "id": "repo_access_20261128T221308Z_agroverse-shop-beta",
       "timestamp_utc": "2026-11-28T22:13:08Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=649 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T182620Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T18:26:20Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1924 method=squash"
     }
   ]
 }
