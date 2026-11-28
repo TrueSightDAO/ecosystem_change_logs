@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T22:31:10Z",
+  "updated_utc": "2026-11-28T22:45:06Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T224504Z_github",
+      "timestamp_utc": "2026-11-28T22:45:04Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/rodney_wieck_samples_evidence_20261128.jpg",
+      "detail": "path=assets/donations/rodney_wieck_samples_evidence_20261128.jpg branch=main"
+    },
     {
       "id": "repo_access_20261128T223108Z_truesight-autopilot",
       "timestamp_utc": "2026-11-28T22:31:08Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1926 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T183047Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T18:30:47Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1925 method=squash"
     }
   ]
 }
