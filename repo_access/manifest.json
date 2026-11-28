@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T21:58:38Z",
+  "updated_utc": "2026-11-28T22:12:44Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T221242Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-11-28T22:12:42Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_beta/pull/371",
+      "detail": "branch=fix/gtin-263-supersede-256 changes=10"
+    },
     {
       "id": "repo_access_20261128T215836Z_agentic-ai-context",
       "timestamp_utc": "2026-11-28T21:58:36Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1924",
       "detail": "branch=docs/black-king-freight-dispute-preserved changes=2"
-    },
-    {
-      "id": "repo_access_20261125T181659Z_go-to-market",
-      "timestamp_utc": "2026-11-25T18:16:59Z",
-      "agent": "sophia",
-      "repo": "go_to_market",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=212 method=squash"
     }
   ]
 }
