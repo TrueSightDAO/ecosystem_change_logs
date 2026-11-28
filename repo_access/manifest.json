@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T22:53:21Z",
+  "updated_utc": "2026-11-28T22:55:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T225539Z_github",
+      "timestamp_utc": "2026-11-28T22:55:39Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/tiktok_listing_submitted_20261128.png",
+      "detail": "path=assets/tiktok_listing_submitted_20261128.png branch=main"
+    },
     {
       "id": "repo_access_20261128T225320Z_agentic-ai-context",
       "timestamp_utc": "2026-11-28T22:53:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=650 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T183505Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T18:35:05Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1928 method=squash"
     }
   ]
 }
