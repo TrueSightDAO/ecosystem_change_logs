@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261128T191829Z_tokenomics",
+  "timestamp_utc": "2026-11-28T19:18:29Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/650",
+  "detail": "branch=fix/contributor-add-backfill-email changes=1"
+}
