@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T21:23:48Z",
+  "updated_utc": "2026-11-28T21:49:15Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T214914Z_truesight-me-beta",
+      "timestamp_utc": "2026-11-28T21:49:14Z",
+      "agent": "sophia",
+      "repo": "truesight_me_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=420 method=squash"
+    },
     {
       "id": "repo_access_20261128T212347Z_agentic-ai-context",
       "timestamp_utc": "2026-11-28T21:23:47Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/go_to_market/pull/211",
       "detail": "branch=content/cacau-na-veia-reel-20261125 changes=1"
-    },
-    {
-      "id": "repo_access_20261125T175452Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-25T17:54:52Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=645 method=squash"
     }
   ]
 }
