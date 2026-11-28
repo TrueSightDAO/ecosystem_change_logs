@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T18:45:03Z",
+  "updated_utc": "2026-11-28T18:50:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T185042Z_tokenomics",
+      "timestamp_utc": "2026-11-28T18:50:42Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/648",
+      "detail": "branch=feat/donation-mint-sentinel-signatures changes=6"
+    },
     {
       "id": "repo_access_20261128T184501Z_farm-media-daemon",
       "timestamp_utc": "2026-11-28T18:45:01Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1914 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T152326Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-25T15:23:26Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=646 method=squash"
     }
   ]
 }
