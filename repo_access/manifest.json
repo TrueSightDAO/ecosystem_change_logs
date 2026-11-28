@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T21:10:48Z",
+  "updated_utc": "2026-11-28T21:23:48Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T212347Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-28T21:23:47Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1973",
+      "detail": "branch=docs/gtin-9.3-reconcile changes=4"
+    },
     {
       "id": "repo_access_20261128T211046Z_tokenomics",
       "timestamp_utc": "2026-11-28T21:10:46Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=645 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T175238Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T17:52:38Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1923 method=squash"
     }
   ]
 }
