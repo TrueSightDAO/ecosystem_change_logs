@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T22:45:06Z",
+  "updated_utc": "2026-11-28T22:53:10Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T225308Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-28T22:53:08Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1976",
+      "detail": "branch=docs/kan-121-u5-shipped-flag-gap changes=5"
+    },
     {
       "id": "repo_access_20261128T224504Z_github",
       "timestamp_utc": "2026-11-28T22:45:04Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1927 method=squash"
-    },
-    {
-      "id": "repo_access_20261125T183224Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T18:32:24Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1926 method=squash"
     }
   ]
 }
