@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T18:50:43Z",
+  "updated_utc": "2026-11-28T18:50:54Z",
   "entries": [
+    {
+      "id": "repo_access_20261128T185053Z_tokenomics",
+      "timestamp_utc": "2026-11-28T18:50:53Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=648 method=squash"
+    },
     {
       "id": "repo_access_20261128T185042Z_tokenomics",
       "timestamp_utc": "2026-11-28T18:50:42Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1915",
       "detail": "branch=docs/intraturn-unit4-manifest-and-token-threshold changes=2"
-    },
-    {
-      "id": "repo_access_20261125T152334Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T15:23:34Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1914 method=squash"
     }
   ]
 }
