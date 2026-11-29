@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T12:57:13Z",
+  "updated_utc": "2026-11-29T12:57:18Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T125717Z_github",
+      "timestamp_utc": "2026-11-29T12:57:17Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_2.png",
+      "detail": "path=assets/2026-11-29_kirsten_production_scaling_2.png branch=main"
+    },
     {
       "id": "repo_access_20261129T125711Z_github",
       "timestamp_utc": "2026-11-29T12:57:11Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=660 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T015231Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T01:52:31Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=659 method=squash"
     }
   ]
 }
