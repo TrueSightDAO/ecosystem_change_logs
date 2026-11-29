@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T07:38:17Z",
+  "updated_utc": "2026-11-29T08:47:33Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T084731Z_farm-media-daemon",
+      "timestamp_utc": "2026-11-29T08:47:31Z",
+      "agent": "sophia",
+      "repo": "farm-media-daemon",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=47 method=squash"
+    },
     {
       "id": "repo_access_20261129T073815Z_farm-media-daemon",
       "timestamp_utc": "2026-11-29T07:38:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/index.json",
       "detail": "path=index.json branch=main"
-    },
-    {
-      "id": "repo_access_20261126T115010Z_generated-media-raw",
-      "timestamp_utc": "2026-11-26T11:50:10Z",
-      "agent": "sophia",
-      "repo": "generated-media-raw",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/cuts/chocolate-process-agroverse-v5-cut.json",
-      "detail": "path=cuts/chocolate-process-agroverse-v5-cut.json branch=main"
     }
   ]
 }
