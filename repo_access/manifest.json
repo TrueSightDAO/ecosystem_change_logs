@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T18:53:40Z",
+  "updated_utc": "2026-11-29T19:05:46Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T190544Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T19:05:44Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=713 method=squash"
+    },
     {
       "id": "repo_access_20261129T185338Z_github",
       "timestamp_utc": "2026-11-29T18:53:38Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1948 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T114238Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T11:42:38Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1948",
-      "detail": "branch=followups/qr-scan-zxingcpp-and-oscar-batch-reconcile changes=1"
     }
   ]
 }
