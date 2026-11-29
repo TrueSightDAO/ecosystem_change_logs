@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T13:24:46Z",
+  "updated_utc": "2026-11-29T13:42:51Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T134249Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-29T13:42:49Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1988",
+      "detail": "branch=docs/kan137-restart-turn-recovery changes=2"
+    },
     {
       "id": "repo_access_20261129T132444Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T13:24:44Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/636",
       "detail": "branch=docs/schema-qr-ad-recipient-live-usage changes=1"
-    },
-    {
-      "id": "repo_access_20261127T052205Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T05:22:05Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1945 method=squash"
     }
   ]
 }
