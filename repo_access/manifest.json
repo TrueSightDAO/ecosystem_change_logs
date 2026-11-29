@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T23:07:54Z",
+  "updated_utc": "2026-11-29T23:12:24Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T231222Z_github",
+      "timestamp_utc": "2026-11-29T23:12:22Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf",
+      "detail": "path=assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf branch=main"
+    },
     {
       "id": "repo_access_20261129T230753Z_agentic-ai-context",
       "timestamp_utc": "2026-11-29T23:07:53Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=668 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T123210Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T12:32:10Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=667 method=squash"
     }
   ]
 }
