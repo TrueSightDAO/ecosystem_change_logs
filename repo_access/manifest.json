@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T22:37:43Z",
+  "updated_utc": "2026-11-29T22:41:16Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T224115Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T22:41:15Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=716 method=squash"
+    },
     {
       "id": "repo_access_20261129T223742Z_agentic-ai-context",
       "timestamp_utc": "2026-11-29T22:37:42Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1950",
       "detail": "branch=fix/ledger-routing-correction changes=2"
-    },
-    {
-      "id": "repo_access_20261127T122706Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T12:27:06Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=666 method=squash"
     }
   ]
 }
