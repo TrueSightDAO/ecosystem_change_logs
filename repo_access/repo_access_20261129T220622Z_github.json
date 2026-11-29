@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261129T220622Z_github",
+  "timestamp_utc": "2026-11-29T22:06:22Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png",
+  "detail": "path=assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png branch=main"
+}
