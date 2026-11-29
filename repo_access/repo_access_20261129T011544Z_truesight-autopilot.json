@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261129T011544Z_truesight-autopilot",
+  "timestamp_utc": "2026-11-29T01:15:44Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/fix/auto-bump-blocked-column-diagnosis/tests/test_jira_loop_board.py",
+  "detail": "path=tests/test_jira_loop_board.py branch=fix/auto-bump-blocked-column-diagnosis"
+}
