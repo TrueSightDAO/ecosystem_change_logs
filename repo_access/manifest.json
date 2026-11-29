@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T02:19:15Z",
+  "updated_utc": "2026-11-29T02:41:57Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T024155Z_tokenomics",
+      "timestamp_utc": "2026-11-29T02:41:55Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=632 method=squash"
+    },
     {
       "id": "repo_access_20261129T021914Z_farm-media-daemon",
       "timestamp_utc": "2026-11-29T02:19:14Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1941 method=squash"
-    },
-    {
-      "id": "repo_access_20261126T023445Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-26T02:34:45Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1941",
-      "detail": "branch=docs/reel-frame-scan-sop changes=1"
     }
   ]
 }
