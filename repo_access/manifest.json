@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T17:44:09Z",
+  "updated_utc": "2026-11-29T18:53:40Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T185338Z_github",
+      "timestamp_utc": "2026-11-29T18:53:38Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_kitchen_chat_replies.png",
+      "detail": "path=assets/2026-11-29_victor_pineda_kitchen_chat_replies.png branch=main"
+    },
     {
       "id": "repo_access_20261129T174407Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T17:44:07Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1948",
       "detail": "branch=followups/qr-scan-zxingcpp-and-oscar-batch-reconcile changes=1"
-    },
-    {
-      "id": "repo_access_20261127T112806Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T11:28:06Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=663 method=squash"
     }
   ]
 }
