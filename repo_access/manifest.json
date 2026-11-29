@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T17:40:33Z",
+  "updated_utc": "2026-11-29T17:41:17Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T174115Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T17:41:15Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/712",
+      "detail": "branch=fix/gitignore-env-bak-variants-v2 changes=1"
+    },
     {
       "id": "repo_access_20261129T174031Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T17:40:31Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1947 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T081423Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T08:14:23Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1946 method=squash"
     }
   ]
 }
