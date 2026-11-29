@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261129T231222Z_github",
+  "timestamp_utc": "2026-11-29T23:12:22Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf",
+  "detail": "path=assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf branch=main"
+}
