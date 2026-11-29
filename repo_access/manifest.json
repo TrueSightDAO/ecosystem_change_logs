@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T01:17:08Z",
+  "updated_utc": "2026-11-29T02:02:04Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T020202Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T02:02:02Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=699 method=squash"
+    },
     {
       "id": "repo_access_20261129T011707Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T01:17:07Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1940",
       "detail": "branch=docs/jira-sop-blocked-on-human changes=1"
-    },
-    {
-      "id": "repo_access_20261126T010005Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-26T01:00:05Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1938 method=squash"
     }
   ]
 }
