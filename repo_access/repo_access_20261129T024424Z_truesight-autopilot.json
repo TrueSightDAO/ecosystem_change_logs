@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261129T024424Z_truesight-autopilot",
+  "timestamp_utc": "2026-11-29T02:44:24Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/701",
+  "detail": "branch=fix/pledge-currency-not-inventory-blocker changes=4"
+}
