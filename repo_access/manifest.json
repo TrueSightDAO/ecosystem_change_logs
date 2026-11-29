@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T00:47:17Z",
+  "updated_utc": "2026-11-29T00:48:14Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T004812Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T00:48:12Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=698 method=squash"
+    },
     {
       "id": "repo_access_20261129T004715Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T00:47:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/653",
       "detail": "branch=fix/jira-stale-alert-wording changes=5"
-    },
-    {
-      "id": "repo_access_20261125T233210Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-25T23:32:10Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1934 method=squash"
     }
   ]
 }
