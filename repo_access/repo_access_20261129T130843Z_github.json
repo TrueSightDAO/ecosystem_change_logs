@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261129T130843Z_github",
+  "timestamp_utc": "2026-11-29T13:08:43Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/20261129_amazon_order_111-8856757-9215427_joyberg_kraft_envelopes_order_summary.png",
+  "detail": "path=assets/20261129_amazon_order_111-8856757-9215427_joyberg_kraft_envelopes_order_summary.png branch=main"
+}
