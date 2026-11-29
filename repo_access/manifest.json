@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T22:00:07Z",
+  "updated_utc": "2026-11-29T22:06:23Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T220622Z_github",
+      "timestamp_utc": "2026-11-29T22:06:22Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png",
+      "detail": "path=assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png branch=main"
+    },
     {
       "id": "repo_access_20261129T220006Z_farm-media-daemon",
       "timestamp_utc": "2026-11-29T22:00:06Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=665 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T120501Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T12:05:01Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/665",
-      "detail": "branch=docs/qr-photo-individual-movement changes=3"
     }
   ]
 }
