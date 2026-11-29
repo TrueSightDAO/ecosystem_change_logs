@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T13:03:43Z",
+  "updated_utc": "2026-11-29T13:08:44Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T130843Z_github",
+      "timestamp_utc": "2026-11-29T13:08:43Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/20261129_amazon_order_111-8856757-9215427_joyberg_kraft_envelopes_order_summary.png",
+      "detail": "path=assets/20261129_amazon_order_111-8856757-9215427_joyberg_kraft_envelopes_order_summary.png branch=main"
+    },
     {
       "id": "repo_access_20261129T130341Z_farm-media-daemon",
       "timestamp_utc": "2026-11-29T13:03:41Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=633 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T015849Z_tokenomics",
-      "timestamp_utc": "2026-11-27T01:58:49Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/633",
-      "detail": "branch=fix/qr-sales-optional-field-regex-and-ledger-url-gate changes=6"
     }
   ]
 }
