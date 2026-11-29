@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T13:11:31Z",
+  "updated_utc": "2026-11-29T13:13:02Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T131300Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-29T13:13:00Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1987",
+      "detail": "branch=kan-113/live-listing-audit changes=1"
+    },
     {
       "id": "repo_access_20261129T131129Z_tokenomics",
       "timestamp_utc": "2026-11-29T13:11:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=634 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T041414Z_tokenomics",
-      "timestamp_utc": "2026-11-27T04:14:14Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/634",
-      "detail": "branch=docs/qr-sheet-recipient-name-col-ad changes=1"
     }
   ]
 }
