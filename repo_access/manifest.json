@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T02:44:26Z",
+  "updated_utc": "2026-11-29T02:53:02Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T025300Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-29T02:53:00Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=1981 method=squash"
+    },
     {
       "id": "repo_access_20261129T024424Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T02:44:24Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=655 method=squash"
-    },
-    {
-      "id": "repo_access_20261126T064924Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-26T06:49:24Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/main/reports/cic_2026_media_assets.pdf",
-      "detail": "path=reports/cic_2026_media_assets.pdf branch=main"
     }
   ]
 }
