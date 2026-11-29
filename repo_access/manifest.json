@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T22:06:23Z",
+  "updated_utc": "2026-11-29T22:29:34Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T222932Z_farm-media-daemon",
+      "timestamp_utc": "2026-11-29T22:29:32Z",
+      "agent": "sophia",
+      "repo": "farm-media-daemon",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=52 method=squash"
+    },
     {
       "id": "repo_access_20261129T220622Z_github",
       "timestamp_utc": "2026-11-29T22:06:22Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/666",
       "detail": "branch=feat/inventory-movement-qr-guard changes=2"
-    },
-    {
-      "id": "repo_access_20261127T120835Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T12:08:35Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=665 method=squash"
     }
   ]
 }
