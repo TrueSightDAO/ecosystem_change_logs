@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T19:54:55Z",
+  "updated_utc": "2026-11-29T19:59:39Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T195938Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-29T19:59:38Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=712 method=squash"
+    },
     {
       "id": "repo_access_20261129T195453Z_github",
       "timestamp_utc": "2026-11-29T19:54:53Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/639",
       "detail": "branch=fix/normalize-agroverse-url-col-g changes=2"
-    },
-    {
-      "id": "repo_access_20261127T120045Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T12:00:45Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=664 method=squash"
     }
   ]
 }
