@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T10:22:23Z",
+  "updated_utc": "2026-11-29T12:07:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T120729Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-29T12:07:29Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1984",
+      "detail": "branch=kan-113/rewrite-launch-listing-oscar-bar changes=3"
+    },
     {
       "id": "repo_access_20261129T102222Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T10:22:22Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=43 method=squash"
-    },
-    {
-      "id": "repo_access_20261126T120115Z_go-to-market",
-      "timestamp_utc": "2026-11-26T12:01:15Z",
-      "agent": "sophia",
-      "repo": "go_to_market",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=213 method=squash"
     }
   ]
 }
