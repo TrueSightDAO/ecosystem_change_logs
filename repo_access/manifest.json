@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T12:57:23Z",
+  "updated_utc": "2026-11-29T12:57:28Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T125726Z_github",
+      "timestamp_utc": "2026-11-29T12:57:26Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_4.png",
+      "detail": "path=assets/2026-11-29_kirsten_production_scaling_4.png branch=main"
+    },
     {
       "id": "repo_access_20261129T125721Z_github",
       "timestamp_utc": "2026-11-29T12:57:21Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1943 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T015552Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T01:55:52Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1943",
-      "detail": "branch=docs/sku-naming-component-vs-product changes=1"
     }
   ]
 }
