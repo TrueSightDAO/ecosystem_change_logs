@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T15:42:40Z",
+  "updated_utc": "2026-11-29T16:45:01Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T164459Z_farm-media-manifests",
+      "timestamp_utc": "2026-11-29T16:44:59Z",
+      "agent": "sophia",
+      "repo": "farm_media_manifests",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=9 method=squash"
+    },
     {
       "id": "repo_access_20261129T154239Z_farm-media-daemon",
       "timestamp_utc": "2026-11-29T15:42:39Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=191 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T055644Z_tokenomics",
-      "timestamp_utc": "2026-11-27T05:56:44Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=638 method=squash"
     }
   ]
 }
