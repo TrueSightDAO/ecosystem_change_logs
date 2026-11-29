@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T12:57:28Z",
+  "updated_utc": "2026-11-29T13:03:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T130341Z_farm-media-daemon",
+      "timestamp_utc": "2026-11-29T13:03:41Z",
+      "agent": "sophia",
+      "repo": "farm-media-daemon",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=48 method=squash"
+    },
     {
       "id": "repo_access_20261129T125726Z_github",
       "timestamp_utc": "2026-11-29T12:57:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/633",
       "detail": "branch=fix/qr-sales-optional-field-regex-and-ledger-url-gate changes=6"
-    },
-    {
-      "id": "repo_access_20261127T015604Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T01:56:04Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1943 method=squash"
     }
   ]
 }
