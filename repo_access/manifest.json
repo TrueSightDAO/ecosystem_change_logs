@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-28T23:13:40Z",
+  "updated_utc": "2026-11-29T00:07:04Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T000702Z_github",
+      "timestamp_utc": "2026-11-29T00:07:02Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/rodney_net80_evidence_20261128.jpg",
+      "detail": "path=assets/donations/rodney_net80_evidence_20261128.jpg branch=main"
+    },
     {
       "id": "repo_access_20261128T231338Z_truesight-autopilot",
       "timestamp_utc": "2026-11-28T23:13:38Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1932",
       "detail": "branch=docs/kan17-jira-nudge-deploy-lag changes=1"
-    },
-    {
-      "id": "repo_access_20261125T195105Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-25T19:51:05Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=651 method=squash"
     }
   ]
 }
