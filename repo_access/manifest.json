@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-29T22:35:08Z",
+  "updated_utc": "2026-11-29T22:37:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261129T223730Z_agentic-ai-context",
+      "timestamp_utc": "2026-11-29T22:37:30Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1993",
+      "detail": "branch=docs/batch-lot-costing-policy changes=5"
+    },
     {
       "id": "repo_access_20261129T223506Z_truesight-autopilot",
       "timestamp_utc": "2026-11-29T22:35:06Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1949 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T122610Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T12:26:10Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1949",
-      "detail": "branch=followups/inventory-ledger-join-key changes=1"
     }
   ]
 }
