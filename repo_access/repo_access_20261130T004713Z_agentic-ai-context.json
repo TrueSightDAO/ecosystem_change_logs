@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261130T004713Z_agentic-ai-context",
+  "timestamp_utc": "2026-11-30T00:47:13Z",
+  "agent": "sophia",
+  "repo": "agentic_ai_context",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1995",
+  "detail": "branch=docs/kan122-live-evidence-20261130 changes=1"
+}
