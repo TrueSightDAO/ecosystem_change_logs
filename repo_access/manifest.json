@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T12:28:47Z",
+  "updated_utc": "2026-11-30T12:44:54Z",
   "entries": [
+    {
+      "id": "repo_access_20261130T124453Z_tokenomics",
+      "timestamp_utc": "2026-11-30T12:44:53Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/657",
+      "detail": "branch=feat/qr-update-tree-guardian-name changes=9"
+    },
     {
       "id": "repo_access_20261130T122845Z_tokenomics",
       "timestamp_utc": "2026-11-30T12:28:45Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1956 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T225854Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T22:58:54Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1956",
-      "detail": "branch=docs/sheet-is-source-of-truth-kan-120 changes=3"
     }
   ]
 }
