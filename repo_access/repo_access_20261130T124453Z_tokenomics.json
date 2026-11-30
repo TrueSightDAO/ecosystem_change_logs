@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261130T124453Z_tokenomics",
+  "timestamp_utc": "2026-11-30T12:44:53Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/657",
+  "detail": "branch=feat/qr-update-tree-guardian-name changes=9"
+}
