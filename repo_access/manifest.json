@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T13:44:59Z",
+  "updated_utc": "2026-11-30T14:51:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261130T145147Z_farm-media-manifests",
+      "timestamp_utc": "2026-11-30T14:51:47Z",
+      "agent": "sophia",
+      "repo": "farm_media_manifests",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=12 method=squash"
+    },
     {
       "id": "repo_access_20261130T134457Z_agentic-ai-context",
       "timestamp_utc": "2026-11-30T13:44:57Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/go_to_market/pull/215",
       "detail": "branch=docs/kan120-mark-sync-scripts-deprecated changes=4"
-    },
-    {
-      "id": "repo_access_20261127T230134Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-27T23:01:34Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=677 method=squash"
     }
   ]
 }
