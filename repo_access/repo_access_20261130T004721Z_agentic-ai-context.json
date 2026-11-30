@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261130T004721Z_agentic-ai-context",
+  "timestamp_utc": "2026-11-30T00:47:21Z",
+  "agent": "sophia",
+  "repo": "agentic_ai_context",
+  "action": "merge_pr",
+  "result": "failure",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=1995 method=squash"
+}
