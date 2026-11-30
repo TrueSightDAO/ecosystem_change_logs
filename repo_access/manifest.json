@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T23:16:57Z",
+  "updated_utc": "2026-11-30T23:21:29Z",
   "entries": [
+    {
+      "id": "repo_access_20261130T232127Z_truesight-autopilot",
+      "timestamp_utc": "2026-11-30T23:21:27Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=662 method=squash"
+    },
     {
       "id": "repo_access_20261130T231655Z_agentic-ai-context",
       "timestamp_utc": "2026-11-30T23:16:55Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1962",
       "detail": "branch=followups/qr-bundle-ocr-deploy-audit changes=1"
-    },
-    {
-      "id": "repo_access_20261128T091840Z_tokenomics",
-      "timestamp_utc": "2026-11-28T09:18:40Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=646 method=squash"
     }
   ]
 }
