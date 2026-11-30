@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T12:26:35Z",
+  "updated_utc": "2026-11-30T12:28:28Z",
   "entries": [
+    {
+      "id": "repo_access_20261130T122826Z_tokenomics",
+      "timestamp_utc": "2026-11-30T12:28:26Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/656",
+      "detail": "branch=fix/col-ad-guardian-name-doc changes=3"
+    },
     {
       "id": "repo_access_20261130T122633Z_lineage-assets",
       "timestamp_utc": "2026-11-30T12:26:33Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1955 method=squash"
-    },
-    {
-      "id": "repo_access_20261127T225638Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-27T22:56:38Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1955",
-      "detail": "branch=docs/tiktok-kan114-115-verified-20261128 changes=3"
     }
   ]
 }
