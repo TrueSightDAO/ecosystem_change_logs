@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261130T120147Z_lineage-assets",
+  "timestamp_utc": "2026-11-30T12:01:47Z",
+  "agent": "sophia",
+  "repo": "lineage-assets",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_36__cert.pdf",
+  "detail": "path=certs/2024_20261027_36__cert.pdf branch=main"
+}
