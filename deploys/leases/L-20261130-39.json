@@ -1,0 +1,10 @@
+{
+  "id": "L-20261130-39",
+  "agent": "sophia",
+  "target_type": "ec2",
+  "target_id": "autopilot",
+  "action": "deploy_autopilot (local)",
+  "started_utc": "2026-11-30T22:43:52Z",
+  "ttl_minutes": 30,
+  "status": "open"
+}
