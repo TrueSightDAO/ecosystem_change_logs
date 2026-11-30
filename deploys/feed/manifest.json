@@ -1,7 +1,20 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T04:30:13Z",
+  "updated_utc": "2026-11-30T05:35:55Z",
   "entries": [
+    {
+      "id": "deploy_20261130T053552Z_1urbgqlnnqc6pv4-gmidh2sywwu62wtdsrv30xk9",
+      "agent": "sophia",
+      "timestamp_utc": "20261130T053552Z",
+      "target_type": "clasp",
+      "target_id": "1UrBgqLnnQc6PV4-gMIDh2SYwWu62wTdSrV30xk9q_eVr2UdoxdzXN38v",
+      "action": "python3 /opt/truesight_autopilot/context/tokenomics/scripts/deploy_gas_project.py 1UrBgqLnnQc6PV4-gMIDh2SYwWu62wTdSrV30xk9q_eVr2UdoxdzXN38v --push --no-hooks",
+      "git_ref": "",
+      "result": "success",
+      "lease_id": "L-20261130-39",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/tree/main/google_app_scripts/1UrBgqLnnQc6PV4-gMIDh2SYwWu62wTdSrV30xk9q_eVr2UdoxdzXN38v",
+      "notes": "gas_deploy_project autopilot tool (DEPLOY_PUSH_SOP Phase 2)"
+    },
     {
       "id": "deploy_20261130T043010Z_1urbgqlnnqc6pv4-gmidh2sywwu62wtdsrv30xk9",
       "agent": "sophia",
@@ -2580,19 +2593,6 @@
       "id": "deploy_20260905T154459Z_autopilot",
       "agent": "sophia",
       "timestamp_utc": "20260905T154459Z",
-      "target_type": "ec2",
-      "target_id": "autopilot",
-      "action": "deploy_autopilot (local)",
-      "git_ref": "",
-      "result": "success",
-      "lease_id": "L-20260905-10",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/commit/9f0e8d3da321efbbf37a3f0ac4495dc35c9dd096",
-      "notes": "autopilot restarted onto 9f0e8d3da321efbbf37a3f0ac4495dc35c9dd096; marker processed on boot."
-    },
-    {
-      "id": "deploy_20260905T153130Z_autopilot",
-      "agent": "sophia",
-      "timestamp_utc": "20260905T153130Z",
       "target_type": "ec2",
       "target_id": "autopilot",
       "action": "deploy_autopilot (local)",
