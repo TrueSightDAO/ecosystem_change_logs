@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-11-30T18:45:25Z",
+  "updated_utc": "2026-11-30T18:53:40Z",
   "entries": [
+    {
+      "id": "repo_access_20261130T185338Z_github",
+      "timestamp_utc": "2026-11-30T18:53:38Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261130_gary_teh_pilot_travel_center_gasoline.jpg",
+      "detail": "path=assets/expense_20261130_gary_teh_pilot_travel_center_gasoline.jpg branch=main"
+    },
     {
       "id": "repo_access_20261130T184523Z_truesight-autopilot",
       "timestamp_utc": "2026-11-30T18:45:23Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/643",
       "detail": "branch=docs/schema-ad-tree-guardian-name changes=4"
-    },
-    {
-      "id": "repo_access_20261128T084315Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-28T08:43:15Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=679 method=squash"
     }
   ]
 }
