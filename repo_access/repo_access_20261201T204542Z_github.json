@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T204542Z_github",
+  "timestamp_utc": "2026-12-01T20:45:42Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/95af672f3de94f75826c6087080d50c5.jpg",
+  "detail": "path=assets/95af672f3de94f75826c6087080d50c5.jpg branch=main"
+}
