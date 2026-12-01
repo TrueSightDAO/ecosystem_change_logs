@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T213221Z_sunmint-partner-program",
+  "timestamp_utc": "2026-12-01T21:32:21Z",
+  "agent": "sophia",
+  "repo": "sunmint-partner-program",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=1 method=squash"
+}
