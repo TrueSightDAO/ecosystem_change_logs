@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T22:40:17Z",
+  "updated_utc": "2026-12-01T22:42:14Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T224213Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-01T22:42:13Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2005 method=squash"
+    },
     {
       "id": "repo_access_20261201T224015Z_dao-protocol",
       "timestamp_utc": "2026-12-01T22:40:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/650",
       "detail": "branch=fix/contributor-add-backfill-email changes=1"
-    },
-    {
-      "id": "repo_access_20261128T191029Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-28T19:10:29Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=686 method=squash"
     }
   ]
 }
