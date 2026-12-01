@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T011446Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-01T01:14:46Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=731 method=squash"
+}
