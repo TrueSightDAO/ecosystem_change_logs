@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T062332Z_china-customs-registry-cache",
+  "timestamp_utc": "2026-12-01T06:23:32Z",
+  "agent": "sophia",
+  "repo": "china-customs-registry-cache",
+  "action": "create_repo",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/china-customs-registry-cache",
+  "detail": "org=TrueSightDAO private=False"
+}
