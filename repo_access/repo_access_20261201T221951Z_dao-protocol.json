@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T221951Z_dao-protocol",
+  "timestamp_utc": "2026-12-01T22:19:51Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/195",
+  "detail": "branch=fix/qr-validate-against-registry changes=3"
+}
