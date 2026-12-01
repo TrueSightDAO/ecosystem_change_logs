@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T21:31:33Z",
+  "updated_utc": "2026-12-01T21:31:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T213139Z_sunmint-partner-program",
+      "timestamp_utc": "2026-12-01T21:31:39Z",
+      "agent": "sophia",
+      "repo": "sunmint-partner-program",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program/blob/main/SunMint_Partner_Onboarding_v3.pdf",
+      "detail": "path=SunMint_Partner_Onboarding_v3.pdf branch=main"
+    },
     {
       "id": "repo_access_20261201T213131Z_sunmint-partner-program",
       "timestamp_utc": "2026-12-01T21:31:31Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/go_to_market/pull/218",
       "detail": "branch=chore/kan120-delete-content-sync changes=16"
-    },
-    {
-      "id": "repo_access_20261128T170343Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-28T17:03:43Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=689 method=squash"
     }
   ]
 }
