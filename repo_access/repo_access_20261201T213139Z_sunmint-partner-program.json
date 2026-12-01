@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T213139Z_sunmint-partner-program",
+  "timestamp_utc": "2026-12-01T21:31:39Z",
+  "agent": "sophia",
+  "repo": "sunmint-partner-program",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program/blob/main/SunMint_Partner_Onboarding_v3.pdf",
+  "detail": "path=SunMint_Partner_Onboarding_v3.pdf branch=main"
+}
