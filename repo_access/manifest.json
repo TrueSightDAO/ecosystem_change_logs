@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T10:19:47Z",
+  "updated_utc": "2026-12-01T11:18:37Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T111835Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-01T11:18:35Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/report/kan43-from-merged-reporter/reports/KAN43_PROPOSED_DECISIONS_20261127.csv",
+      "detail": "path=reports/KAN43_PROPOSED_DECISIONS_20261127.csv branch=report/kan43-from-merged-reporter"
+    },
     {
       "id": "repo_access_20261201T101946Z_agentic-ai-context",
       "timestamp_utc": "2026-12-01T10:19:46Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1963 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T110904Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-28T11:09:04Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=685 method=squash"
     }
   ]
 }
