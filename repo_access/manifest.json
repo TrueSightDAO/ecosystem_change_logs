@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T22:53:13Z",
+  "updated_utc": "2026-12-01T23:08:11Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T230809Z_dao-protocol",
+      "timestamp_utc": "2026-12-01T23:08:09Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/196",
+      "detail": "branch=fix/qr-report-sales-wiring changes=3"
+    },
     {
       "id": "repo_access_20261201T225312Z_agentic-ai-context",
       "timestamp_utc": "2026-12-01T22:53:12Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=651 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T194353Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T19:43:53Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1969",
-      "detail": "branch=docs/kan120-blank-status-measured changes=3"
     }
   ]
 }
