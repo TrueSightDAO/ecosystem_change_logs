@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T09:19:05Z",
+  "updated_utc": "2026-12-01T10:19:47Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T101946Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-01T10:19:46Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2003",
+      "detail": "branch=report/kan43-from-merged-reporter changes=1"
+    },
     {
       "id": "repo_access_20261201T091903Z_dao-protocol",
       "timestamp_utc": "2026-12-01T09:19:03Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=685 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T110732Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T11:07:32Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1965",
-      "detail": "branch=docs/kan113-estate-oscar changes=2"
     }
   ]
 }
