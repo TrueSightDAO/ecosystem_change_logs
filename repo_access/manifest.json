@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T23:20:20Z",
+  "updated_utc": "2026-12-01T23:26:56Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T232654Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-01T23:26:54Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2006 method=squash"
+    },
     {
       "id": "repo_access_20261201T232019Z_tokenomics",
       "timestamp_utc": "2026-12-01T23:20:19Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=652 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T205022Z_dao-protocol",
-      "timestamp_utc": "2026-11-28T20:50:22Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/192",
-      "detail": "branch=feat/report-contribution-review-cli changes=3"
     }
   ]
 }
