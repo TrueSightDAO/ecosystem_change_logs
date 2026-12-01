@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T06:23:34Z",
+  "updated_utc": "2026-12-01T07:56:35Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T075633Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-01T07:56:33Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/734",
+      "detail": "branch=fix/cert-ledger-manager-sa changes=3"
+    },
     {
       "id": "repo_access_20261201T062332Z_china-customs-registry-cache",
       "timestamp_utc": "2026-12-01T06:23:32Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1964 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T103915Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T10:39:15Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1964",
-      "detail": "branch=docs/kan113-ops-doc-three-gates changes=2"
     }
   ]
 }
