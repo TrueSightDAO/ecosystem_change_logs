@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T213131Z_sunmint-partner-program",
+  "timestamp_utc": "2026-12-01T21:31:31Z",
+  "agent": "sophia",
+  "repo": "sunmint-partner-program",
+  "action": "create_repo",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program",
+  "detail": "org=TrueSightDAO private=True"
+}
