@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T224015Z_dao-protocol",
+  "timestamp_utc": "2026-12-01T22:40:15Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=195 method=squash"
+}
