@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T03:24:22Z",
+  "updated_utc": "2026-12-01T06:23:34Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T062332Z_china-customs-registry-cache",
+      "timestamp_utc": "2026-12-01T06:23:32Z",
+      "agent": "sophia",
+      "repo": "china-customs-registry-cache",
+      "action": "create_repo",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/china-customs-registry-cache",
+      "detail": "org=TrueSightDAO private=False"
+    },
     {
       "id": "repo_access_20261201T032421Z_truesight-autopilot",
       "timestamp_utc": "2026-12-01T03:24:21Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1964",
       "detail": "branch=docs/kan113-ops-doc-three-gates changes=2"
-    },
-    {
-      "id": "repo_access_20261128T103801Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T10:38:01Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1963",
-      "detail": "branch=docs/kan113-single-sku-and-gtin-route changes=7"
     }
   ]
 }
