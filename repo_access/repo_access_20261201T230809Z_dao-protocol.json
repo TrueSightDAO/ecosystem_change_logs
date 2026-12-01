@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T230809Z_dao-protocol",
+  "timestamp_utc": "2026-12-01T23:08:09Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/196",
+  "detail": "branch=fix/qr-report-sales-wiring changes=3"
+}
