@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261201T141648Z_tokenomics",
+  "timestamp_utc": "2026-12-01T14:16:48Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/658",
+  "detail": "branch=docs/content-marketing-schema changes=2"
+}
