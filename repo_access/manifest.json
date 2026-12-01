@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-01T20:48:28Z",
+  "updated_utc": "2026-12-01T21:31:33Z",
   "entries": [
+    {
+      "id": "repo_access_20261201T213131Z_sunmint-partner-program",
+      "timestamp_utc": "2026-12-01T21:31:31Z",
+      "agent": "sophia",
+      "repo": "sunmint-partner-program",
+      "action": "create_repo",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program",
+      "detail": "org=TrueSightDAO private=True"
+    },
     {
       "id": "repo_access_20261201T204826Z_agentic-ai-context",
       "timestamp_utc": "2026-12-01T20:48:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=689 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T163641Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T16:36:41Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1967 method=squash"
     }
   ]
 }
