@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261202T205256Z_agentic-ai-context",
+  "timestamp_utc": "2026-12-02T20:52:56Z",
+  "agent": "sophia",
+  "repo": "agentic_ai_context",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/docs/china-cacao-registry-portals/china_cacao_registry/cocoa_suppliers_worldwide.csv",
+  "detail": "path=china_cacao_registry/cocoa_suppliers_worldwide.csv branch=docs/china-cacao-registry-portals"
+}
