@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T20:48:34Z",
+  "updated_utc": "2026-12-02T20:52:45Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T205243Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-02T20:52:43Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2014",
+      "detail": "branch=docs/china-cacao-registry-portals changes=1"
+    },
     {
       "id": "repo_access_20261202T204832Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T20:48:32Z",
@@ -2187,17 +2198,6 @@
       "repo": "truesight_autopilot",
       "action": "merge_pr",
       "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=698 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T005003Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T00:50:03Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=698 method=squash"
