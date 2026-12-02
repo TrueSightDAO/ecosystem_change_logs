@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T16:27:08Z",
+  "updated_utc": "2026-12-02T18:44:32Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T184430Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-02T18:44:30Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/749",
+      "detail": "branch=fix/gallery-entry-coords changes=5"
+    },
     {
       "id": "repo_access_20261202T162706Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T16:27:06Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/rodney_sunmint_donation_evidence_3up.jpg",
       "detail": "path=assets/donations/rodney_sunmint_donation_evidence_3up.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261128T225539Z_github",
-      "timestamp_utc": "2026-11-28T22:55:39Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/tiktok_listing_submitted_20261128.png",
-      "detail": "path=assets/tiktok_listing_submitted_20261128.png branch=main"
     }
   ]
 }
