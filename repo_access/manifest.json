@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T20:54:04Z",
+  "updated_utc": "2026-12-02T20:54:12Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T205410Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-02T20:54:10Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2015 method=squash"
+    },
     {
       "id": "repo_access_20261202T205402Z_agentic-ai-context",
       "timestamp_utc": "2026-12-02T20:54:02Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1978 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T010551Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T01:05:51Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1978",
-      "detail": "branch=docs/gtin-block-860010660-provenance changes=1"
     }
   ]
 }
