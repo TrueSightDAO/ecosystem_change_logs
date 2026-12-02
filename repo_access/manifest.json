@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T00:18:38Z",
+  "updated_utc": "2026-12-02T00:20:47Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T002045Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-02T00:20:45Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2007",
+      "detail": "branch=fix/tiktok-ceremonial-3b-corrections changes=2"
+    },
     {
       "id": "repo_access_20261202T001836Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T00:18:36Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=420 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T212347Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T21:23:47Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1973",
-      "detail": "branch=docs/gtin-9.3-reconcile changes=4"
     }
   ]
 }
