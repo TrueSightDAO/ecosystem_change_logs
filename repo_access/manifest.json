@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T08:41:31Z",
+  "updated_utc": "2026-12-02T13:04:46Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T130444Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-02T13:04:44Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/747",
+      "detail": "branch=fix/backfill-import-pollution changes=1"
+    },
     {
       "id": "repo_access_20261202T084129Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T08:41:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1970 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T215143Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T21:51:43Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1974",
-      "detail": "branch=plan/kan43-resume-tracker-update changes=4"
     }
   ]
 }
