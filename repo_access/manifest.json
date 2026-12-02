@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T20:57:23Z",
+  "updated_utc": "2026-12-02T21:40:17Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T214015Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-02T21:40:15Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2015 method=squash"
+    },
     {
       "id": "repo_access_20261202T205721Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T20:57:21Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/fix/auto-bump-blocked-column-diagnosis/tests/test_jira_loop_board.py",
       "detail": "path=tests/test_jira_loop_board.py branch=fix/auto-bump-blocked-column-diagnosis"
-    },
-    {
-      "id": "repo_access_20261129T011140Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T01:11:40Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/699",
-      "detail": "branch=fix/auto-bump-blocked-column-diagnosis changes=4"
     }
   ]
 }
