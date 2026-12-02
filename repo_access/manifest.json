@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T14:11:27Z",
+  "updated_utc": "2026-12-02T14:13:04Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T141302Z_store-interaction-attachments",
+      "timestamp_utc": "2026-12-02T14:13:02Z",
+      "agent": "sophia",
+      "repo": "store_interaction_attachments",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf",
+      "detail": "path=cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf branch=main"
+    },
     {
       "id": "repo_access_20261202T141125Z_agentic-ai-context",
       "timestamp_utc": "2026-12-02T14:11:25Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1976",
       "detail": "branch=docs/kan-121-u5-shipped-flag-gap changes=5"
-    },
-    {
-      "id": "repo_access_20261128T224504Z_github",
-      "timestamp_utc": "2026-11-28T22:45:04Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/rodney_wieck_samples_evidence_20261128.jpg",
-      "detail": "path=assets/donations/rodney_wieck_samples_evidence_20261128.jpg branch=main"
     }
   ]
 }
