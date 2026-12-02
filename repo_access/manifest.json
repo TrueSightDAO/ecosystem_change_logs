@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T14:13:04Z",
+  "updated_utc": "2026-12-02T15:25:09Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T152508Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-02T15:25:08Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/748",
+      "detail": "branch=feat/manifest-gps-from-zip changes=1"
+    },
     {
       "id": "repo_access_20261202T141302Z_store-interaction-attachments",
       "timestamp_utc": "2026-12-02T14:13:02Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1976 method=squash"
-    },
-    {
-      "id": "repo_access_20261128T225308Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-28T22:53:08Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1976",
-      "detail": "branch=docs/kan-121-u5-shipped-flag-gap changes=5"
     }
   ]
 }
