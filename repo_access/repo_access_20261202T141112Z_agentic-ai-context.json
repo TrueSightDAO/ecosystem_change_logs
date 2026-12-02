@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261202T141112Z_agentic-ai-context",
+  "timestamp_utc": "2026-12-02T14:11:12Z",
+  "agent": "sophia",
+  "repo": "agentic_ai_context",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/docs/flow-of-funds-lawrence-cacao-legacy/reports/attachments/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf",
+  "detail": "path=reports/attachments/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf branch=docs/flow-of-funds-lawrence-cacao-legacy"
+}
