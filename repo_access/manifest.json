@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T18:50:31Z",
+  "updated_utc": "2026-12-02T19:23:10Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T192309Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-02T19:23:09Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=750 method=squash"
+    },
     {
       "id": "repo_access_20261202T185029Z_agentic-ai-context",
       "timestamp_utc": "2026-12-02T18:50:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/rodney_net80_evidence_20261128.jpg",
       "detail": "path=assets/donations/rodney_net80_evidence_20261128.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261128T231338Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-28T23:13:38Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=693 method=squash"
     }
   ]
 }
