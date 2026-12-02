@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-02T14:07:20Z",
+  "updated_utc": "2026-12-02T14:11:07Z",
   "entries": [
+    {
+      "id": "repo_access_20261202T141105Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-02T14:11:05Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2009",
+      "detail": "branch=docs/flow-of-funds-lawrence-cacao-legacy changes=1"
+    },
     {
       "id": "repo_access_20261202T140718Z_truesight-autopilot",
       "timestamp_utc": "2026-12-02T14:07:18Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/692",
       "detail": "branch=feat/kan-132-goal-ticket-terminal changes=5"
-    },
-    {
-      "id": "repo_access_20261128T221308Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-11-28T22:13:08Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=371 method=squash"
     }
   ]
 }
