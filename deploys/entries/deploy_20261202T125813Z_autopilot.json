@@ -1,0 +1,13 @@
+{
+  "id": "deploy_20261202T125813Z_autopilot",
+  "agent": "sophia",
+  "timestamp_utc": "20261202T125813Z",
+  "target_type": "ec2",
+  "target_id": "autopilot",
+  "action": "deploy_autopilot (local)",
+  "git_ref": "",
+  "result": "success",
+  "lease_id": "L-20261202-39",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/commit/3b4a47636d6a5d326f076e1a5c37bb673ebdca3c",
+  "notes": "autopilot restarted onto 3b4a47636d6a5d326f076e1a5c37bb673ebdca3c; marker processed on boot."
+}
