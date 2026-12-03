@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T23:16:14Z",
+  "updated_utc": "2026-12-03T23:29:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T232947Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-03T23:29:47Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/main/reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf",
+      "detail": "path=reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf branch=main"
+    },
     {
       "id": "repo_access_20261203T231613Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-03T23:16:13Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_2.png",
       "detail": "path=assets/2026-11-29_kirsten_production_scaling_2.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T125711Z_github",
-      "timestamp_utc": "2026-11-29T12:57:11Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_1.png",
-      "detail": "path=assets/2026-11-29_kirsten_production_scaling_1.png branch=main"
     }
   ]
 }
