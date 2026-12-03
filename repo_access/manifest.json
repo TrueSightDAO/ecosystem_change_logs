@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T12:28:56Z",
+  "updated_utc": "2026-12-03T12:29:01Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T122859Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-03T12:28:59Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/feat/extract-watermark-gps-v2/tests/test_extract_watermark_gps.py",
+      "detail": "path=tests/test_extract_watermark_gps.py branch=feat/extract-watermark-gps-v2"
+    },
     {
       "id": "repo_access_20261203T122854Z_truesight-autopilot",
       "timestamp_utc": "2026-12-03T12:28:54Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=692 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T084731Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-29T08:47:31Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=47 method=squash"
     }
   ]
 }
