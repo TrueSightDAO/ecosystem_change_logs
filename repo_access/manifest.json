@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T11:13:17Z",
+  "updated_utc": "2026-12-03T12:25:13Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T122511Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-03T12:25:11Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "branch=feat/extract-watermark-gps changes=1"
+    },
     {
       "id": "repo_access_20261203T111315Z_truesight-autopilot",
       "timestamp_utc": "2026-12-03T11:13:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=46 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T051706Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T05:17:06Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=704 method=squash"
     }
   ]
 }
