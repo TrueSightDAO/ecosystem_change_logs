@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T12:29:17Z",
+  "updated_utc": "2026-12-03T21:50:30Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T215028Z_tokenomics",
+      "timestamp_utc": "2026-12-03T21:50:28Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/661",
+      "detail": "branch=fix/optional-field-label-leak changes=4"
+    },
     {
       "id": "repo_access_20261203T122915Z_truesight-autopilot",
       "timestamp_utc": "2026-12-03T12:29:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1984 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T120729Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T12:07:29Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1984",
-      "detail": "branch=kan-113/rewrite-launch-listing-oscar-bar changes=3"
     }
   ]
 }
