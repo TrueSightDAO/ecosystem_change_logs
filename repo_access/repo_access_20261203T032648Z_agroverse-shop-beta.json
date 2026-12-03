@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261203T032648Z_agroverse-shop-beta",
+  "timestamp_utc": "2026-12-03T03:26:48Z",
+  "agent": "sophia",
+  "repo": "agroverse_shop_beta",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=372 method=squash"
+}
