@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T23:30:23Z",
+  "updated_utc": "2026-12-03T23:30:34Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T233033Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-03T23:30:33Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2022 method=squash"
+    },
     {
       "id": "repo_access_20261203T233021Z_agentic-ai-context",
       "timestamp_utc": "2026-12-03T23:30:21Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_4.png",
       "detail": "path=assets/2026-11-29_kirsten_production_scaling_4.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T125721Z_github",
-      "timestamp_utc": "2026-11-29T12:57:21Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_production_scaling_3.png",
-      "detail": "path=assets/2026-11-29_kirsten_production_scaling_3.png branch=main"
     }
   ]
 }
