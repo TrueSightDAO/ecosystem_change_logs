@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T21:55:27Z",
+  "updated_utc": "2026-12-03T21:55:37Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T215536Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-03T21:55:36Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2021 method=squash"
+    },
     {
       "id": "repo_access_20261203T215525Z_agentic-ai-context",
       "timestamp_utc": "2026-12-03T21:55:25Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_2.png",
       "detail": "path=assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_2.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T125454Z_github",
-      "timestamp_utc": "2026-11-29T12:54:54Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_1.png",
-      "detail": "path=assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_1.png branch=main"
     }
   ]
 }
