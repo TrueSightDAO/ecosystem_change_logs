@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T21:51:00Z",
+  "updated_utc": "2026-12-03T21:55:27Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T215525Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-03T21:55:25Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2021",
+      "detail": "branch=docs/editorial-tone-2-6-positive-assertion-product-copy changes=2"
+    },
     {
       "id": "repo_access_20261203T215058Z_tokenomics",
       "timestamp_utc": "2026-12-03T21:50:58Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_1.png",
       "detail": "path=assets/2026-11-28_victor_pineda_commercial_kitchen_outreach_1.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T124451Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T12:44:51Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=706 method=squash"
     }
   ]
 }
