@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T07:47:11Z",
+  "updated_utc": "2026-12-03T11:13:17Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T111315Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-03T11:13:15Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=755 method=squash"
+    },
     {
       "id": "repo_access_20261203T074709Z_farm-media-manifests",
       "timestamp_utc": "2026-12-03T07:47:09Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=704 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T042936Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T04:29:36Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=702 method=squash"
     }
   ]
 }
