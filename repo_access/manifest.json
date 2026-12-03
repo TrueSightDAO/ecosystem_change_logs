@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T01:20:19Z",
+  "updated_utc": "2026-12-03T03:26:50Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T032648Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-03T03:26:48Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=372 method=squash"
+    },
     {
       "id": "repo_access_20261203T012017Z_truesight-autopilot",
       "timestamp_utc": "2026-12-03T01:20:17Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1981 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T024424Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T02:44:24Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/701",
-      "detail": "branch=fix/pledge-currency-not-inventory-blocker changes=4"
     }
   ]
 }
