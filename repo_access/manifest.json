@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-03T03:26:50Z",
+  "updated_utc": "2026-12-03T04:13:39Z",
   "entries": [
+    {
+      "id": "repo_access_20261203T041337Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-03T04:13:37Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "branch=feat/alert-dedupe-5min changes=3"
+    },
     {
       "id": "repo_access_20261203T032648Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-03T03:26:48Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=701 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T025300Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T02:53:00Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1981 method=squash"
     }
   ]
 }
