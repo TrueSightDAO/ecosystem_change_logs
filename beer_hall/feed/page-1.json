@@ -1,12 +1,20 @@
 {
   "schema_version": 1,
   "channel": "beer_hall",
-  "generated_at": "2026-11-25T07:29:17Z",
+  "generated_at": "2026-12-04T00:10:05Z",
   "page": 1,
   "page_size": 10,
-  "total": 136,
+  "total": 137,
   "page_count": 14,
   "entries": [
+    {
+      "id": "beer-hall-2026-12-04T001005Z",
+      "posted_at_utc": "2026-12-04T00:10:05Z",
+      "slug": "sales-pipeline-unblocked-qr-fixes-cert-accessibility",
+      "preview": "*Automated daily digest of the DAO* - **AGL4 sales unblocked** — a shadowed proxy name meant SALES_AGL4 was silently not processing; shipment URL normalization also stops sales from being silently skipped when column G …",
+      "markdown_path": "beer_hall/entries/beer-hall_2026-12-04T001005Z_sales-pipeline-unblocked-qr-fixes-cert-accessibility.md",
+      "json_path": "beer_hall/entries/beer-hall_2026-12-04T001005Z_sales-pipeline-unblocked-qr-fixes-cert-accessibility.json"
+    },
     {
       "id": "beer-hall-2026-11-25T072917Z",
       "posted_at_utc": "2026-11-25T07:29:17Z",
@@ -78,14 +86,6 @@
       "preview": "Automated daily digest of the DAO - **Treasury Cache Publisher Restored** — Malformed URL in TBM ledger (missing `/edit` suffix) was crashing the cron; fix deployed, all 16 ledgers now publishing (was 15). - **Service A…",
       "markdown_path": "beer_hall/entries/beer-hall_2026-10-18T033301Z_treasury-cache-fix-sa-access-matrix.md",
       "json_path": "beer_hall/entries/beer-hall_2026-10-18T033301Z_treasury-cache-fix-sa-access-matrix.json"
-    },
-    {
-      "id": "beer-hall-2026-10-16T033651Z",
-      "posted_at_utc": "2026-10-16T03:36:51Z",
-      "slug": "cfr-payout-live-settlement-sop-merged",
-      "preview": "Automated daily digest of the DAO - **CFR Anapu PIX Payout Schedule Shipped** — 86 trees, R$430 total, clickable per-tree links in PDF; all 86/86 links verified resolving. - **Cross-Ledger Freight Settlement SOP (§5.16)…",
-      "markdown_path": "beer_hall/entries/beer-hall_2026-10-16T033651Z_cfr-payout-live-settlement-sop-merged.md",
-      "json_path": "beer_hall/entries/beer-hall_2026-10-16T033651Z_cfr-payout-live-settlement-sop-merged.json"
     }
   ]
 }
