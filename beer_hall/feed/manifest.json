@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "channel": "beer_hall",
-  "generated_at": "2026-11-25T07:29:17Z",
+  "generated_at": "2026-12-04T00:10:05Z",
   "page_size": 10,
-  "total": 136,
+  "total": 137,
   "page_count": 14,
   "pages": [
     {
@@ -74,7 +74,7 @@
     {
       "page": 14,
       "file": "beer_hall/feed/page-14.json",
-      "count": 6
+      "count": 7
     }
   ]
 }
