@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:49:11Z",
+  "updated_utc": "2026-12-05T03:52:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T035242Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T03:52:42Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/764",
+      "detail": "branch=feat/kan-blocked-reassign-governor changes=10"
+    },
     {
       "id": "repo_access_20261205T034909Z_tokenomics",
       "timestamp_utc": "2026-12-05T03:49:09Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=722 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T054119Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-30T05:41:19Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=56 method=squash"
     }
   ]
 }
