@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:42:45Z",
+  "updated_utc": "2026-12-05T02:42:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T024248Z_tokenomics",
+      "timestamp_utc": "2026-12-05T02:42:48Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=664 method=squash"
+    },
     {
       "id": "repo_access_20261205T024244Z_dao-protocol",
       "timestamp_utc": "2026-12-05T02:42:44Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf",
       "detail": "path=assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261129T230753Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T23:07:53Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1994 method=squash"
     }
   ]
 }
