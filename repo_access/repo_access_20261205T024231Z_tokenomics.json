@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T024231Z_tokenomics",
+  "timestamp_utc": "2026-12-05T02:42:31Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/664",
+  "detail": "branch=fix/kan-208-canonical-ledger-url changes=6"
+}
