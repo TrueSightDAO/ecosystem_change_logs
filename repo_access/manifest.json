@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:42:49Z",
+  "updated_utc": "2026-12-05T02:50:16Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T025015Z_tokenomics",
+      "timestamp_utc": "2026-12-05T02:50:15Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/665",
+      "detail": "branch=fix/kan-208-blocked-rows-fail-loud changes=8"
+    },
     {
       "id": "repo_access_20261205T024248Z_tokenomics",
       "timestamp_utc": "2026-12-05T02:42:48Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=717 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T231222Z_github",
-      "timestamp_utc": "2026-11-29T23:12:22Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf",
-      "detail": "path=assets/2026-11-29_contribution_certificate_victor_east_bay_kitchen_Edgar_20261129220633_4062.pdf branch=main"
     }
   ]
 }
