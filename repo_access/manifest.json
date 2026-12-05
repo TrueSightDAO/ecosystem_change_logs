@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T01:13:38Z",
+  "updated_utc": "2026-12-05T01:23:01Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T012259Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T01:22:59Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/763",
+      "detail": "branch=feat/kan-wip-cap-two-in-progress changes=7"
+    },
     {
       "id": "repo_access_20261205T011336Z_dao-protocol",
       "timestamp_utc": "2026-12-05T01:13:36Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_kirsten_dennis_menlo_park_kitchen.png",
       "detail": "path=assets/2026-11-29_kirsten_dennis_menlo_park_kitchen.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T142652Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T14:26:52Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=708 method=squash"
     }
   ]
 }
