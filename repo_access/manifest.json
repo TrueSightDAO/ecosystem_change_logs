@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T04:14:00Z",
+  "updated_utc": "2026-12-05T04:16:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T041559Z_tokenomics",
+      "timestamp_utc": "2026-12-05T04:15:59Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=669 method=squash"
+    },
     {
       "id": "repo_access_20261205T041358Z_tokenomics",
       "timestamp_utc": "2026-12-05T04:13:58Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2025_20261025_43__cert.pdf",
       "detail": "path=certs/2025_20261025_43__cert.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261130T115016Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-30T11:50:16Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=60 method=squash"
     }
   ]
 }
