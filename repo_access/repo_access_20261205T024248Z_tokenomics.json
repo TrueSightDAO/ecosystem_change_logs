@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T024248Z_tokenomics",
+  "timestamp_utc": "2026-12-05T02:42:48Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=664 method=squash"
+}
