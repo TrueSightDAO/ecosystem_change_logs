@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T17:50:03Z",
+  "updated_utc": "2026-12-05T18:52:28Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T185226Z_farm-media-daemon",
+      "timestamp_utc": "2026-12-05T18:52:26Z",
+      "agent": "sophia",
+      "repo": "farm-media-daemon",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=63 method=squash"
+    },
     {
       "id": "repo_access_20261205T175001Z_farm-media-daemon",
       "timestamp_utc": "2026-12-05T17:50:01Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_36__cert.pdf",
       "detail": "path=certs/2024_20261027_36__cert.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261130T154416Z_lineage-assets",
-      "timestamp_utc": "2026-11-30T15:44:16Z",
-      "agent": "sophia",
-      "repo": "lineage-assets",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2025_20261025_43__cert.pdf",
-      "detail": "path=certs/2025_20261025_43__cert.pdf branch=main"
     }
   ]
 }
