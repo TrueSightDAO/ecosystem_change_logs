@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T00:50:00Z",
+  "updated_utc": "2026-12-05T01:13:27Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T011324Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T01:13:24Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/197",
+      "detail": "branch=fix/shipping-rates-error-status-codes changes=4"
+    },
     {
       "id": "repo_access_20261205T004958Z_sentiment-importer",
       "timestamp_utc": "2026-12-05T00:49:58Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=709 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T134301Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T13:43:01Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1988 method=squash"
     }
   ]
 }
