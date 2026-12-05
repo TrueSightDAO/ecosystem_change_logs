@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T04:16:00Z",
+  "updated_utc": "2026-12-05T05:00:26Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T050024Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-05T05:00:24Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2032",
+      "detail": "branch=sop/pert-phase-boxing-and-rank-order changes=4"
+    },
     {
       "id": "repo_access_20261205T041559Z_tokenomics",
       "timestamp_utc": "2026-12-05T04:15:59Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_36__cert.pdf",
       "detail": "path=certs/2024_20261027_36__cert.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261130T120142Z_lineage-assets",
-      "timestamp_utc": "2026-11-30T12:01:42Z",
-      "agent": "sophia",
-      "repo": "lineage-assets",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2025_20261025_43__cert.pdf",
-      "detail": "path=certs/2025_20261025_43__cert.pdf branch=main"
     }
   ]
 }
