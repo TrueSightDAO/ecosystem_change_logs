@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T014740Z_dao-protocol",
+  "timestamp_utc": "2026-12-05T01:47:40Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/198",
+  "detail": "branch=fix/shipping-require-destination changes=7"
+}
