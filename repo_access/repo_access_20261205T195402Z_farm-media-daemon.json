@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T195402Z_farm-media-daemon",
+  "timestamp_utc": "2026-12-05T19:54:02Z",
+  "agent": "sophia",
+  "repo": "farm-media-daemon",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/farm-media-daemon/pull/64",
+  "detail": "branch=docs/frame-publish-and-ingested changes=1"
+}
