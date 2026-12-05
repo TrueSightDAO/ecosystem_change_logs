@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:34:00Z",
+  "updated_utc": "2026-12-05T02:36:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T023647Z_tokenomics",
+      "timestamp_utc": "2026-12-05T02:36:47Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/663",
+      "detail": "branch=fix/capital-injection-doget-branch changes=1"
+    },
     {
       "id": "repo_access_20261205T023359Z_dao-protocol",
       "timestamp_utc": "2026-12-05T02:33:59Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1993",
       "detail": "branch=docs/batch-lot-costing-policy changes=5"
-    },
-    {
-      "id": "repo_access_20261129T223506Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T22:35:06Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=715 method=squash"
     }
   ]
 }
