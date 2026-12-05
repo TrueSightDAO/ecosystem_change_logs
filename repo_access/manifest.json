@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T00:49:49Z",
+  "updated_utc": "2026-12-05T00:50:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T004958Z_sentiment-importer",
+      "timestamp_utc": "2026-12-05T00:49:58Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=1150 method=squash"
+    },
     {
       "id": "repo_access_20261205T004948Z_sentiment-importer",
       "timestamp_utc": "2026-12-05T00:49:48Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1988 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T134249Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T13:42:49Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1988",
-      "detail": "branch=docs/kan137-restart-turn-recovery changes=2"
     }
   ]
 }
