@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T023030Z_tokenomics",
+  "timestamp_utc": "2026-12-05T02:30:30Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/662",
+  "detail": "branch=fix/capital-injection-bare-amount changes=1"
+}
