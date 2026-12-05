@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:05:13Z",
+  "updated_utc": "2026-12-05T03:08:04Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T030802Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T03:08:02Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/203",
+      "detail": "branch=fix/qr-creds-resolve-own-checkout changes=2"
+    },
     {
       "id": "repo_access_20261205T030512Z_tokenomics",
       "timestamp_utc": "2026-12-05T03:05:12Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/719",
       "detail": "branch=feat/pitch-deck-cli changes=3"
-    },
-    {
-      "id": "repo_access_20261130T000744Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-30T00:07:44Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1994 method=squash"
     }
   ]
 }
