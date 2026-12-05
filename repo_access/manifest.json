@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:31:41Z",
+  "updated_utc": "2026-12-05T02:34:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T023359Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T02:33:59Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=201 method=squash"
+    },
     {
       "id": "repo_access_20261205T023139Z_dao-protocol",
       "timestamp_utc": "2026-12-05T02:31:39Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=715 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T222932Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-29T22:29:32Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=52 method=squash"
     }
   ]
 }
