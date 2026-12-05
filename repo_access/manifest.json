@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:41:17Z",
+  "updated_utc": "2026-12-05T03:47:38Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T034737Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-05T03:47:37Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2030",
+      "detail": "branch=docs/kan-wip-cap-sop changes=4"
+    },
     {
       "id": "repo_access_20261205T034116Z_tokenomics",
       "timestamp_utc": "2026-12-05T03:41:16Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1997",
       "detail": "branch=receipts/anthropic-claude-batch-2026 changes=1"
-    },
-    {
-      "id": "repo_access_20261130T032942Z_dao-protocol",
-      "timestamp_utc": "2026-11-30T03:29:42Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=193 method=squash"
     }
   ]
 }
