@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T01:38:17Z",
+  "updated_utc": "2026-12-05T01:39:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T013947Z_github",
+      "timestamp_utc": "2026-12-05T01:39:47Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/capital_injection_elizabeth_wong_20261203_agl16.png",
+      "detail": "path=assets/capital_injection_elizabeth_wong_20261203_agl16.png branch=main"
+    },
     {
       "id": "repo_access_20261205T013816Z_truesight-autopilot",
       "timestamp_utc": "2026-12-05T01:38:16Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/711",
       "detail": "branch=fix/gitignore-env-bak-variants changes=1"
-    },
-    {
-      "id": "repo_access_20261129T164459Z_farm-media-manifests",
-      "timestamp_utc": "2026-11-29T16:44:59Z",
-      "agent": "sophia",
-      "repo": "farm_media_manifests",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=9 method=squash"
     }
   ]
 }
