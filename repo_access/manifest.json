@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T01:56:46Z",
+  "updated_utc": "2026-12-05T01:56:57Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T015655Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T01:56:55Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=199 method=squash"
+    },
     {
       "id": "repo_access_20261205T015645Z_dao-protocol",
       "timestamp_utc": "2026-12-05T01:56:45Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_kitchen_chat_brother_reply.png",
       "detail": "path=assets/2026-11-29_victor_pineda_kitchen_chat_brother_reply.png branch=main"
-    },
-    {
-      "id": "repo_access_20261129T194552Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-29T19:45:52Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=50 method=squash"
     }
   ]
 }
