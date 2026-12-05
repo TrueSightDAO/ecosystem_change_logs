@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T035846Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-05T03:58:46Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/765",
+  "detail": "branch=feat/kan-assign-blocked-on-human-to-governor changes=6"
+}
