@@ -1,7 +1,20 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:34:17Z",
+  "updated_utc": "2026-12-05T02:36:08Z",
   "entries": [
+    {
+      "id": "deploy_20261205T023604Z_1orwgdgckts55owiyoysr-y4sde52t-eumrtdgae",
+      "agent": "sophia",
+      "timestamp_utc": "20261205T023604Z",
+      "target_type": "clasp",
+      "target_id": "1orWgdGckts55owiYOysR_y4sde52T_eUmrtDGAEkb4YV5DlUfJ0JZC5J",
+      "action": "python3 /opt/truesight_autopilot/context/tokenomics/scripts/deploy_gas_project.py 1orWgdGckts55owiYOysR_y4sde52T_eUmrtDGAEkb4YV5DlUfJ0JZC5J --push --no-hooks",
+      "git_ref": "",
+      "result": "success",
+      "lease_id": "L-20261205-39",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/tree/main/google_app_scripts/1orWgdGckts55owiYOysR_y4sde52T_eUmrtDGAEkb4YV5DlUfJ0JZC5J",
+      "notes": "gas_deploy_project autopilot tool (DEPLOY_PUSH_SOP Phase 2)"
+    },
     {
       "id": "deploy_20261205T023414Z_1orwgdgckts55owiyoysr-y4sde52t-eumrtdgae",
       "agent": "sophia",
@@ -2588,19 +2601,6 @@
       "lease_id": "L-20260905-10",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/commit/bc0531ab8938ee0f6d08f20cf59e78f9f00b3408",
       "notes": "autopilot restarted onto bc0531ab8938ee0f6d08f20cf59e78f9f00b3408; marker processed on boot."
-    },
-    {
-      "id": "deploy_20260905T205935Z_agroverse-shop-prod",
-      "agent": "sophia",
-      "timestamp_utc": "20260905T205935Z",
-      "target_type": "prod-sync",
-      "target_id": "agroverse_shop_prod",
-      "action": "sync_beta_to_prod agroverse_shop_prod",
-      "git_ref": "",
-      "result": "success",
-      "lease_id": "L-20260905-10",
-      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_prod/commits/main",
-      "notes": "sync_beta_to_prod autopilot tool (DEPLOY_PUSH_SOP Phase 2)"
     }
   ]
 }
