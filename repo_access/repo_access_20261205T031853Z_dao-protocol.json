@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T031853Z_dao-protocol",
+  "timestamp_utc": "2026-12-05T03:18:53Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/204",
+  "detail": "branch=fix/prod-base-url-apex-not-www changes=4"
+}
