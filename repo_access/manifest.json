@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T05:00:37Z",
+  "updated_utc": "2026-12-05T05:01:22Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T050120Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T05:01:20Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=766 method=squash"
+    },
     {
       "id": "repo_access_20261205T050035Z_agentic-ai-context",
       "timestamp_utc": "2026-12-05T05:00:35Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/656",
       "detail": "branch=fix/col-ad-guardian-name-doc changes=3"
-    },
-    {
-      "id": "repo_access_20261130T122633Z_lineage-assets",
-      "timestamp_utc": "2026-11-30T12:26:33Z",
-      "agent": "sophia",
-      "repo": "lineage-assets",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_36__cert.pdf",
-      "detail": "path=certs/2024_20261027_36__cert.pdf branch=main"
     }
   ]
 }
