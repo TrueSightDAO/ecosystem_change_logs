@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T01:44:42Z",
+  "updated_utc": "2026-12-05T01:47:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T014740Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T01:47:40Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/198",
+      "detail": "branch=fix/shipping-require-destination changes=7"
+    },
     {
       "id": "repo_access_20261205T014440Z_truesight-autopilot",
       "timestamp_utc": "2026-12-05T01:44:40Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=713 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T185338Z_github",
-      "timestamp_utc": "2026-11-29T18:53:38Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_kitchen_chat_replies.png",
-      "detail": "path=assets/2026-11-29_victor_pineda_kitchen_chat_replies.png branch=main"
     }
   ]
 }
