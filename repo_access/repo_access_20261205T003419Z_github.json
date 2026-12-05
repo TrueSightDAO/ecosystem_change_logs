@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T003419Z_github",
+  "timestamp_utc": "2026-12-05T00:34:19Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png",
+  "detail": "path=assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png branch=main"
+}
