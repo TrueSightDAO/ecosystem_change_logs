@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:50:16Z",
+  "updated_utc": "2026-12-05T03:05:13Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T030512Z_tokenomics",
+      "timestamp_utc": "2026-12-05T03:05:12Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/666",
+      "detail": "branch=docs/schema-blocked-status changes=4"
+    },
     {
       "id": "repo_access_20261205T025015Z_tokenomics",
       "timestamp_utc": "2026-12-05T02:50:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1994 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T234051Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T23:40:51Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=717 method=squash"
     }
   ]
 }
