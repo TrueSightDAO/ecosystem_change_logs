@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:19:02Z",
+  "updated_utc": "2026-12-05T03:19:06Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T031904Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T03:19:04Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=204 method=squash"
+    },
     {
       "id": "repo_access_20261205T031900Z_tokenomics",
       "timestamp_utc": "2026-12-05T03:19:00Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=54 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T013730Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-30T01:37:30Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1996 method=squash"
     }
   ]
 }
