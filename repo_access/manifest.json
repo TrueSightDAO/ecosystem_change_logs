@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:19:11Z",
+  "updated_utc": "2026-12-05T03:20:45Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T032043Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-05T03:20:43Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2029",
+      "detail": "branch=docs/confluence-chart-sop-directives changes=1"
+    },
     {
       "id": "repo_access_20261205T031909Z_tokenomics",
       "timestamp_utc": "2026-12-05T03:19:09Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=719 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T014541Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-30T01:45:41Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1995 method=squash"
     }
   ]
 }
