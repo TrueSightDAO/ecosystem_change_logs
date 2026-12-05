@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:58:48Z",
+  "updated_utc": "2026-12-05T04:14:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T041358Z_tokenomics",
+      "timestamp_utc": "2026-12-05T04:13:58Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/669",
+      "detail": "branch=feat/kan-184-buyer-name-col-ai changes=7"
+    },
     {
       "id": "repo_access_20261205T035846Z_truesight-autopilot",
       "timestamp_utc": "2026-12-05T03:58:46Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=60 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T105554Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-30T10:55:54Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=59 method=squash"
     }
   ]
 }
