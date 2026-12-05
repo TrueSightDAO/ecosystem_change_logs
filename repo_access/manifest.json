@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T00:21:57Z",
+  "updated_utc": "2026-12-05T00:33:59Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T003357Z_sentiment-importer",
+      "timestamp_utc": "2026-12-05T00:33:57Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=1149 method=squash"
+    },
     {
       "id": "repo_access_20261205T002156Z_sentiment-importer",
       "timestamp_utc": "2026-12-05T00:21:56Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1987 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T131300Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T13:13:00Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1987",
-      "detail": "branch=kan-113/live-listing-audit changes=1"
     }
   ]
 }
