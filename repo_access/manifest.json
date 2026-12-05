@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T00:34:21Z",
+  "updated_utc": "2026-12-05T00:49:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T004948Z_sentiment-importer",
+      "timestamp_utc": "2026-12-05T00:49:48Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1150",
+      "detail": "branch=fix/kan186-stripe-empty-description changes=3"
+    },
     {
       "id": "repo_access_20261205T003419Z_github",
       "timestamp_utc": "2026-12-05T00:34:19Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1988",
       "detail": "branch=docs/kan137-restart-turn-recovery changes=2"
-    },
-    {
-      "id": "repo_access_20261129T132444Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-29T13:24:44Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=708 method=squash"
     }
   ]
 }
