@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T02:30:42Z",
+  "updated_utc": "2026-12-05T02:31:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T023139Z_dao-protocol",
+      "timestamp_utc": "2026-12-05T02:31:39Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/201",
+      "detail": "branch=fix/qr-code-check-infra-failure-503 changes=8"
+    },
     {
       "id": "repo_access_20261205T023041Z_tokenomics",
       "timestamp_utc": "2026-12-05T02:30:41Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=52 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T220622Z_github",
-      "timestamp_utc": "2026-11-29T22:06:22Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png",
-      "detail": "path=assets/2026-11-29_victor_pineda_brother_commercial_kitchen_east_bay.png branch=main"
     }
   ]
 }
