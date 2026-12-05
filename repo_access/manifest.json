@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T16:46:41Z",
+  "updated_utc": "2026-12-05T16:48:07Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T164805Z_farm-media-daemon",
+      "timestamp_utc": "2026-12-05T16:48:05Z",
+      "agent": "sophia",
+      "repo": "farm-media-daemon",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/farm-media-daemon/pull/63",
+      "detail": "branch=fix/frame-publish-use-manifest-raw-url changes=6"
+    },
     {
       "id": "repo_access_20261205T164640Z_farm-media-daemon",
       "timestamp_utc": "2026-12-05T16:46:40Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=723 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T152214Z_lineage-assets",
-      "timestamp_utc": "2026-11-30T15:22:14Z",
-      "agent": "sophia",
-      "repo": "lineage-assets",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_36__cert.pdf",
-      "detail": "path=certs/2024_20261027_36__cert.pdf branch=main"
     }
   ]
 }
