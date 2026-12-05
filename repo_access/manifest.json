@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T01:47:57Z",
+  "updated_utc": "2026-12-05T01:54:25Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T015424Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T01:54:24Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=763 method=squash"
+    },
     {
       "id": "repo_access_20261205T014756Z_dao-protocol",
       "timestamp_utc": "2026-12-05T01:47:56Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=714 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T192948Z_farm-media-manifests",
-      "timestamp_utc": "2026-11-29T19:29:48Z",
-      "agent": "sophia",
-      "repo": "farm_media_manifests",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=10 method=squash"
     }
   ]
 }
