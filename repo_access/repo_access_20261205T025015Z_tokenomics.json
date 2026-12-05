@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T025015Z_tokenomics",
+  "timestamp_utc": "2026-12-05T02:50:15Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/665",
+  "detail": "branch=fix/kan-208-blocked-rows-fail-loud changes=8"
+}
