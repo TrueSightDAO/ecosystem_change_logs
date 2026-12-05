@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T00:33:59Z",
+  "updated_utc": "2026-12-05T00:34:21Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T003419Z_github",
+      "timestamp_utc": "2026-12-05T00:34:19Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png",
+      "detail": "path=assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png branch=main"
+    },
     {
       "id": "repo_access_20261205T003357Z_sentiment-importer",
       "timestamp_utc": "2026-12-05T00:33:57Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=708 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T131312Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T13:13:12Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1987 method=squash"
     }
   ]
 }
