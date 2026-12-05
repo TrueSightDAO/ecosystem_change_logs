@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-04T23:55:45Z",
+  "updated_utc": "2026-12-05T00:13:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T001306Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T00:13:06Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=761 method=squash"
+    },
     {
       "id": "repo_access_20261204T235543Z_truesight-autopilot",
       "timestamp_utc": "2026-12-04T23:55:43Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1986 method=squash"
-    },
-    {
-      "id": "repo_access_20261129T130850Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-29T13:08:50Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/1986",
-      "detail": "branch=kan-113/retract-shared-gtin-defect changes=3"
     }
   ]
 }
