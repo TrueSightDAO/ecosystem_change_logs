@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261205T195413Z_farm-media-daemon",
+  "timestamp_utc": "2026-12-05T19:54:13Z",
+  "agent": "sophia",
+  "repo": "farm-media-daemon",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=64 method=squash"
+}
