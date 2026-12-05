@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-05T03:57:11Z",
+  "updated_utc": "2026-12-05T03:58:48Z",
   "entries": [
+    {
+      "id": "repo_access_20261205T035846Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-05T03:58:46Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/765",
+      "detail": "branch=feat/kan-assign-blocked-on-human-to-governor changes=6"
+    },
     {
       "id": "repo_access_20261205T035710Z_truesight-autopilot",
       "timestamp_utc": "2026-12-05T03:57:10Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=59 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T085045Z_farm-media-daemon",
-      "timestamp_utc": "2026-11-30T08:50:45Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=58 method=squash"
     }
   ]
 }
