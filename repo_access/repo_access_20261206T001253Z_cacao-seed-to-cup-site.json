@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261206T001253Z_cacao-seed-to-cup-site",
+  "timestamp_utc": "2026-12-06T00:12:53Z",
+  "agent": "sophia",
+  "repo": "cacao-seed-to-cup-site",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/cacao-seed-to-cup-site/blob/main/README.txt",
+  "detail": "path=README.txt branch=main"
+}
