@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-06T23:23:42Z",
+  "updated_utc": "2026-12-06T23:25:52Z",
   "entries": [
+    {
+      "id": "repo_access_20261206T232551Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-06T23:25:51Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=769 method=squash"
+    },
     {
       "id": "repo_access_20261206T232340Z_store-interaction-attachments",
       "timestamp_utc": "2026-12-06T23:23:40Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "branch=fix/kan-147-ticket-intake-defaults changes=3"
-    },
-    {
-      "id": "repo_access_20261130T214855Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-30T21:48:55Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "branch=fix/kan-147-probe changes=1"
     }
   ]
 }
