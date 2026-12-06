@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-06T00:12:41Z",
+  "updated_utc": "2026-12-06T00:12:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261206T001248Z_cacao-seed-to-cup-site",
+      "timestamp_utc": "2026-12-06T00:12:48Z",
+      "agent": "sophia",
+      "repo": "cacao-seed-to-cup-site",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/cacao-seed-to-cup-site/blob/main/index.html",
+      "detail": "path=index.html branch=main"
+    },
     {
       "id": "repo_access_20261206T001239Z_cacao-seed-to-cup-site",
       "timestamp_utc": "2026-12-06T00:12:39Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2000 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T171859Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-30T17:18:59Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2000",
-      "detail": "branch=docs/cert-sop-rev6-provenance-and-awardee changes=6"
     }
   ]
 }
