@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-06T03:09:00Z",
+  "updated_utc": "2026-12-06T03:42:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261206T034239Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-06T03:42:39Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/768",
+      "detail": "branch=feat/compliance-repo-pattern changes=2"
+    },
     {
       "id": "repo_access_20261206T030859Z_agentic-ai-context",
       "timestamp_utc": "2026-12-06T03:08:59Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261130_gary_teh_pilot_travel_center_gasoline.jpg",
       "detail": "path=assets/expense_20261130_gary_teh_pilot_travel_center_gasoline.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261130T184523Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-30T18:45:23Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=724 method=squash"
     }
   ]
 }
