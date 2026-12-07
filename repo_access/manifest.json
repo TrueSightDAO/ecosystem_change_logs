@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T09:29:17Z",
+  "updated_utc": "2026-12-07T12:52:23Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T125221Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-07T12:52:21Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=774 method=squash"
+    },
     {
       "id": "repo_access_20261207T092915Z_truesight-autopilot",
       "timestamp_utc": "2026-12-07T09:29:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/cuts/chocolate-export-day-v1.cut.json",
       "detail": "path=cuts/chocolate-export-day-v1.cut.json branch=main"
-    },
-    {
-      "id": "repo_access_20261201T011446Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-01T01:14:46Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=731 method=squash"
     }
   ]
 }
