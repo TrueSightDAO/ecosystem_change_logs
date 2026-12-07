@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-06T23:25:52Z",
+  "updated_utc": "2026-12-07T03:08:25Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T030823Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-07T03:08:23Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2034",
+      "detail": "branch=research/hedonic-price-modelling-cacao-tcm changes=1"
+    },
     {
       "id": "repo_access_20261206T232551Z_truesight-autopilot",
       "timestamp_utc": "2026-12-06T23:25:51Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2001",
       "detail": "branch=docs/cert-sop-rev7-institutional-only changes=6"
-    },
-    {
-      "id": "repo_access_20261130T215013Z_truesight-autopilot",
-      "timestamp_utc": "2026-11-30T21:50:13Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "branch=fix/kan-147-ticket-intake-defaults changes=3"
     }
   ]
 }
