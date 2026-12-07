@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T15:44:36Z",
+  "updated_utc": "2026-12-07T15:49:20Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T154918Z_github",
+      "timestamp_utc": "2026-12-07T15:49:18Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf",
+      "detail": "path=assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf branch=main"
+    },
     {
       "id": "repo_access_20261207T154434Z_github",
       "timestamp_utc": "2026-12-07T15:44:34Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/734",
       "detail": "branch=fix/cert-ledger-manager-sa changes=3"
-    },
-    {
-      "id": "repo_access_20261201T062332Z_china-customs-registry-cache",
-      "timestamp_utc": "2026-12-01T06:23:32Z",
-      "agent": "sophia",
-      "repo": "china-customs-registry-cache",
-      "action": "create_repo",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/china-customs-registry-cache",
-      "detail": "org=TrueSightDAO private=False"
     }
   ]
 }
