@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T15:49:20Z",
+  "updated_utc": "2026-12-07T15:49:25Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T154923Z_github",
+      "timestamp_utc": "2026-12-07T15:49:23Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg",
+      "detail": "path=assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg branch=main"
+    },
     {
       "id": "repo_access_20261207T154918Z_github",
       "timestamp_utc": "2026-12-07T15:49:18Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=734 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T075633Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-01T07:56:33Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/734",
-      "detail": "branch=fix/cert-ledger-manager-sa changes=3"
     }
   ]
 }
