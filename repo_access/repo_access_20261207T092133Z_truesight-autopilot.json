@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261207T092133Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-07T09:21:33Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/773",
+  "detail": "branch=feat/kan-226-perspective-cli changes=2"
+}
