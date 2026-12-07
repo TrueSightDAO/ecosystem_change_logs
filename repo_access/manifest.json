@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T03:08:25Z",
+  "updated_utc": "2026-12-07T03:08:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T030840Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-07T03:08:40Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2034 method=squash"
+    },
     {
       "id": "repo_access_20261207T030823Z_agentic-ai-context",
       "timestamp_utc": "2026-12-07T03:08:23Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2001 method=squash"
-    },
-    {
-      "id": "repo_access_20261130T215307Z_agentic-ai-context",
-      "timestamp_utc": "2026-11-30T21:53:07Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2001",
-      "detail": "branch=docs/cert-sop-rev7-institutional-only changes=6"
     }
   ]
 }
