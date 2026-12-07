@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T21:33:19Z",
+  "updated_utc": "2026-12-07T21:33:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T213330Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-07T21:33:30Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2037 method=squash"
+    },
     {
       "id": "repo_access_20261207T213317Z_agentic-ai-context",
       "timestamp_utc": "2026-12-07T21:33:17Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/e7b89edfba844b599ef04ce0e2706f81.jpg",
       "detail": "path=assets/e7b89edfba844b599ef04ce0e2706f81.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261201T204542Z_github",
-      "timestamp_utc": "2026-12-01T20:45:42Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/95af672f3de94f75826c6087080d50c5.jpg",
-      "detail": "path=assets/95af672f3de94f75826c6087080d50c5.jpg branch=main"
     }
   ]
 }
