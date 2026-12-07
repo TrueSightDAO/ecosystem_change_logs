@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T15:44:31Z",
+  "updated_utc": "2026-12-07T15:44:36Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T154434Z_github",
+      "timestamp_utc": "2026-12-07T15:44:34Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG",
+      "detail": "path=assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG branch=main"
+    },
     {
       "id": "repo_access_20261207T154429Z_github",
       "timestamp_utc": "2026-12-07T15:44:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/china-customs-registry-cache",
       "detail": "org=TrueSightDAO private=False"
-    },
-    {
-      "id": "repo_access_20261201T032421Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-01T03:24:21Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=732 method=squash"
     }
   ]
 }
