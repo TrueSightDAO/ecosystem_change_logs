@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261207T222520Z_store-interaction-attachments",
+  "timestamp_utc": "2026-12-07T22:25:20Z",
+  "agent": "sophia",
+  "repo": "store_interaction_attachments",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf",
+  "detail": "path=receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf branch=main"
+}
