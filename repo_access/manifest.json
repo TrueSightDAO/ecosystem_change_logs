@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T22:25:32Z",
+  "updated_utc": "2026-12-07T22:25:38Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T222536Z_store-interaction-attachments",
+      "timestamp_utc": "2026-12-07T22:25:36Z",
+      "agent": "sophia",
+      "repo": "store_interaction_attachments",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250442073-kirsten-to-gary-20261117.pdf",
+      "detail": "path=receipts/shipping/usps-9334611043900250442073-kirsten-to-gary-20261117.pdf branch=main"
+    },
     {
       "id": "repo_access_20261207T222530Z_store-interaction-attachments",
       "timestamp_utc": "2026-12-07T22:25:30Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program/blob/main/SunMint_Partner_Onboarding_v3.pdf",
       "detail": "path=SunMint_Partner_Onboarding_v3.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261201T213131Z_sunmint-partner-program",
-      "timestamp_utc": "2026-12-01T21:31:31Z",
-      "agent": "sophia",
-      "repo": "sunmint-partner-program",
-      "action": "create_repo",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program",
-      "detail": "org=TrueSightDAO private=True"
     }
   ]
 }
