@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T22:25:21Z",
+  "updated_utc": "2026-12-07T22:25:27Z",
   "entries": [
+    {
+      "id": "repo_access_20261207T222525Z_store-interaction-attachments",
+      "timestamp_utc": "2026-12-07T22:25:25Z",
+      "agent": "sophia",
+      "repo": "store_interaction_attachments",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250444404-kirsten-to-gary-20261117.pdf",
+      "detail": "path=receipts/shipping/usps-9334611043900250444404-kirsten-to-gary-20261117.pdf branch=main"
+    },
     {
       "id": "repo_access_20261207T222520Z_store-interaction-attachments",
       "timestamp_utc": "2026-12-07T22:25:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2004",
       "detail": "branch=followup/qr-code-validator-rejects-batch-convention changes=1"
-    },
-    {
-      "id": "repo_access_20261201T204554Z_github",
-      "timestamp_utc": "2026-12-01T20:45:54Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/a90a4362f1b7488ca567a53bc2d1ef80.jpg",
-      "detail": "path=assets/a90a4362f1b7488ca567a53bc2d1ef80.jpg branch=main"
     }
   ]
 }
