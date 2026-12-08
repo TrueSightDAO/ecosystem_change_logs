@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T04:15:25Z",
+  "updated_utc": "2026-12-08T04:43:26Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T044324Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-08T04:43:24Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/fix/issue-cert-assets-repo-slug-overload/tests/test_issue_tree_certificate_repo_slug.py",
+      "detail": "path=tests/test_issue_tree_certificate_repo_slug.py branch=fix/issue-cert-assets-repo-slug-overload"
+    },
     {
       "id": "repo_access_20261208T041523Z_truesight-autopilot",
       "timestamp_utc": "2026-12-08T04:15:23Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2005",
       "detail": "branch=docs/kan-166-durable-fix-link changes=1"
-    },
-    {
-      "id": "repo_access_20261201T221951Z_dao-protocol",
-      "timestamp_utc": "2026-12-01T22:19:51Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/195",
-      "detail": "branch=fix/qr-validate-against-registry changes=3"
     }
   ]
 }
