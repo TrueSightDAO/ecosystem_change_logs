@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T03:14:46Z",
+  "updated_utc": "2026-12-08T03:24:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T032439Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-08T03:24:39Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2038",
+      "detail": "branch=docs/followups-tracking-tab-drift-third-occurrence changes=1"
+    },
     {
       "id": "repo_access_20261208T031444Z_tokenomics",
       "timestamp_utc": "2026-12-08T03:14:44Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/194",
       "detail": "branch=fix/qr-code-validator-optional-farm-token changes=4"
-    },
-    {
-      "id": "repo_access_20261201T213221Z_sunmint-partner-program",
-      "timestamp_utc": "2026-12-01T21:32:21Z",
-      "agent": "sophia",
-      "repo": "sunmint-partner-program",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1 method=squash"
     }
   ]
 }
