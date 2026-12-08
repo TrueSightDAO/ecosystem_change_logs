@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T03:24:41Z",
+  "updated_utc": "2026-12-08T03:24:49Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T032447Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-08T03:24:47Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2038 method=squash"
+    },
     {
       "id": "repo_access_20261208T032439Z_agentic-ai-context",
       "timestamp_utc": "2026-12-08T03:24:39Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=194 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T213908Z_dao-protocol",
-      "timestamp_utc": "2026-12-01T21:39:08Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/194",
-      "detail": "branch=fix/qr-code-validator-optional-farm-token changes=4"
     }
   ]
 }
