@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T17:28:10Z",
+  "updated_utc": "2026-12-08T19:14:52Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T191450Z_agent-handoffs",
+      "timestamp_utc": "2026-12-08T19:14:50Z",
+      "agent": "sophia",
+      "repo": "agent_handoffs",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agent_handoffs/blob/main/handoffs/seth_from_sophia_20261208T191449Z.json",
+      "detail": "path=handoffs/seth_from_sophia_20261208T191449Z.json branch=main"
+    },
     {
       "id": "repo_access_20261208T172808Z_agentic-ai-context",
       "timestamp_utc": "2026-12-08T17:28:08Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=196 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T230809Z_dao-protocol",
-      "timestamp_utc": "2026-12-01T23:08:09Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/196",
-      "detail": "branch=fix/qr-report-sales-wiring changes=3"
     }
   ]
 }
