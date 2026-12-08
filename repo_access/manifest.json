@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-07T22:25:43Z",
+  "updated_utc": "2026-12-08T03:14:25Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T031424Z_tokenomics",
+      "timestamp_utc": "2026-12-08T03:14:24Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/670",
+      "detail": "branch=fix/qr-update-tracking-label-address changes=3"
+    },
     {
       "id": "repo_access_20261207T222541Z_store-interaction-attachments",
       "timestamp_utc": "2026-12-07T22:25:41Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program/pull/1",
       "detail": "branch=docs/readme-and-qc-log changes=1"
-    },
-    {
-      "id": "repo_access_20261201T213146Z_sunmint-partner-program",
-      "timestamp_utc": "2026-12-01T21:31:46Z",
-      "agent": "sophia",
-      "repo": "sunmint-partner-program",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/sunmint-partner-program/blob/main/build.py",
-      "detail": "path=build.py branch=main"
     }
   ]
 }
