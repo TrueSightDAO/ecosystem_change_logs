@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T14:19:10Z",
+  "updated_utc": "2026-12-08T17:17:51Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T171749Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-08T17:17:49Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2040",
+      "detail": "branch=docs/growth-model-f5-and-agroverse changes=2"
+    },
     {
       "id": "repo_access_20261208T141908Z_agentic-ai-context",
       "timestamp_utc": "2026-12-08T14:19:08Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2005 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T224015Z_dao-protocol",
-      "timestamp_utc": "2026-12-01T22:40:15Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=195 method=squash"
     }
   ]
 }
