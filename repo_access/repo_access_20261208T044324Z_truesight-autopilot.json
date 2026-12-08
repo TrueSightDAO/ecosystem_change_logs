@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261208T044324Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-08T04:43:24Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/fix/issue-cert-assets-repo-slug-overload/tests/test_issue_tree_certificate_repo_slug.py",
+  "detail": "path=tests/test_issue_tree_certificate_repo_slug.py branch=fix/issue-cert-assets-repo-slug-overload"
+}
