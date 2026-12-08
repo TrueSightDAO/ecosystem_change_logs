@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T17:17:51Z",
+  "updated_utc": "2026-12-08T17:18:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T171807Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-08T17:18:07Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2041",
+      "detail": "branch=docs/growth-model-companion-index changes=1"
+    },
     {
       "id": "repo_access_20261208T171749Z_agentic-ai-context",
       "timestamp_utc": "2026-12-08T17:17:49Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2006",
       "detail": "branch=docs/retail-sale-netting-and-contributor-gate changes=2"
-    },
-    {
-      "id": "repo_access_20261201T224213Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-01T22:42:13Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2005 method=squash"
     }
   ]
 }
