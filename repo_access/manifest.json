@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-08T19:14:52Z",
+  "updated_utc": "2026-12-08T20:45:47Z",
   "entries": [
+    {
+      "id": "repo_access_20261208T204545Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-08T20:45:45Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2046",
+      "detail": "branch=docs/growth-five-status-and-four-step-audit changes=6"
+    },
     {
       "id": "repo_access_20261208T191450Z_agent-handoffs",
       "timestamp_utc": "2026-12-08T19:14:50Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2006 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T230841Z_dao-protocol",
-      "timestamp_utc": "2026-12-01T23:08:41Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=196 method=squash"
     }
   ]
 }
