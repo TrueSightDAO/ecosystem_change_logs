@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261209T215035Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-09T21:50:35Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/787",
+  "detail": "branch=fix/manifest-sidecar-dedupe-livephotos changes=5"
+}
