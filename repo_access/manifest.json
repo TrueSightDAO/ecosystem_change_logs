@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-09T13:04:31Z",
+  "updated_utc": "2026-12-09T13:19:37Z",
   "entries": [
+    {
+      "id": "repo_access_20261209T131935Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-09T13:19:35Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=781 method=squash"
+    },
     {
       "id": "repo_access_20261209T130429Z_truesight-autopilot",
       "timestamp_utc": "2026-12-09T13:04:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2007 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T002045Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T00:20:45Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2007",
-      "detail": "branch=fix/tiktok-ceremonial-3b-corrections changes=2"
     }
   ]
 }
