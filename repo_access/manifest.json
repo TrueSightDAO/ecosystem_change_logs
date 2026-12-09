@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-09T03:12:47Z",
+  "updated_utc": "2026-12-09T07:56:41Z",
   "entries": [
+    {
+      "id": "repo_access_20261209T075639Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-09T07:56:39Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=780 method=squash"
+    },
     {
       "id": "repo_access_20261209T031245Z_truesight-autopilot",
       "timestamp_utc": "2026-12-09T03:12:45Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2006 method=squash"
-    },
-    {
-      "id": "repo_access_20261201T232019Z_tokenomics",
-      "timestamp_utc": "2026-12-01T23:20:19Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=659 method=squash"
     }
   ]
 }
