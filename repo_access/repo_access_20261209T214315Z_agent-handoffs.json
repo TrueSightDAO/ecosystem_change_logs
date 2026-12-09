@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261209T214315Z_agent-handoffs",
+  "timestamp_utc": "2026-12-09T21:43:15Z",
+  "agent": "sophia",
+  "repo": "agent_handoffs",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/agent_handoffs/blob/main/handoffs/envoy_from_sophia_20261209T214313Z.json",
+  "detail": "path=handoffs/envoy_from_sophia_20261209T214313Z.json branch=main"
+}
