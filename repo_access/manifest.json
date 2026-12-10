@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-10T20:01:30Z",
+  "updated_utc": "2026-12-10T20:50:47Z",
   "entries": [
+    {
+      "id": "repo_access_20261210T205045Z_dao-protocol",
+      "timestamp_utc": "2026-12-10T20:50:45Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/205",
+      "detail": "branch=kan-233-background-email-critical-path changes=8"
+    },
     {
       "id": "repo_access_20261210T200129Z_agentic-ai-context",
       "timestamp_utc": "2026-12-10T20:01:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf",
       "detail": "path=cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261202T141125Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T14:11:25Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2009 method=squash"
     }
   ]
 }
