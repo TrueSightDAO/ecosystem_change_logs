@@ -1,12 +1,20 @@
 {
   "schema_version": 1,
   "channel": "beer_hall",
-  "generated_at": "2026-12-04T00:10:05Z",
+  "generated_at": "2026-12-10T13:31:00Z",
   "page": 1,
   "page_size": 10,
-  "total": 137,
+  "total": 138,
   "page_count": 14,
   "entries": [
+    {
+      "id": "beer-hall-2026-12-10T133100Z",
+      "posted_at_utc": "2026-12-10T13:31:00Z",
+      "slug": "sale-row-blocking-dao-stack-checkout-capital-injection",
+      "preview": "*Automated daily digest of the DAO* - **Sale rows no longer silently skipped** — unrouted sales and rows missing column G now flag BLOCKED instead of being silently dropped; multi-code sales derive their column G from t…",
+      "markdown_path": "beer_hall/entries/beer-hall_2026-12-10T133100Z_sale-row-blocking-dao-stack-checkout-capital-injection.md",
+      "json_path": "beer_hall/entries/beer-hall_2026-12-10T133100Z_sale-row-blocking-dao-stack-checkout-capital-injection.json"
+    },
     {
       "id": "beer-hall-2026-12-04T001005Z",
       "posted_at_utc": "2026-12-04T00:10:05Z",
@@ -78,14 +86,6 @@
       "preview": "Automated daily digest of the DAO - **Warehouse Logistics Attribution Corrected** — 6 h warehouse work (10/13–10/16: unload, unpack, storage solution) reassigned from Gary Teh to Kirsten Ritschel (Kiki's Cocoa); erroneo…",
       "markdown_path": "beer_hall/entries/beer-hall_2026-10-19T034403Z_warehouse-logistics-attribution-corrected.md",
       "json_path": "beer_hall/entries/beer-hall_2026-10-19T034403Z_warehouse-logistics-attribution-corrected.json"
-    },
-    {
-      "id": "beer-hall-2026-10-18T033301Z",
-      "posted_at_utc": "2026-10-18T03:33:01Z",
-      "slug": "treasury-cache-fix-sa-access-matrix",
-      "preview": "Automated daily digest of the DAO - **Treasury Cache Publisher Restored** — Malformed URL in TBM ledger (missing `/edit` suffix) was crashing the cron; fix deployed, all 16 ledgers now publishing (was 15). - **Service A…",
-      "markdown_path": "beer_hall/entries/beer-hall_2026-10-18T033301Z_treasury-cache-fix-sa-access-matrix.md",
-      "json_path": "beer_hall/entries/beer-hall_2026-10-18T033301Z_treasury-cache-fix-sa-access-matrix.json"
     }
   ]
 }
