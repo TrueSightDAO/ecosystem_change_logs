@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T21:53:39Z",
+  "updated_utc": "2026-12-11T21:54:19Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T215417Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-11T21:54:17Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=379 method=squash"
+    },
     {
       "id": "repo_access_20261211T215337Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-11T21:53:37Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/docs/china-cacao-registry-portals/china_cacao_registry/cocoa_suppliers_worldwide.csv",
       "detail": "path=china_cacao_registry/cocoa_suppliers_worldwide.csv branch=docs/china-cacao-registry-portals"
-    },
-    {
-      "id": "repo_access_20261202T205251Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T20:52:51Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/docs/china-cacao-registry-portals/china_cacao_registry/mapa_all_brazil.csv",
-      "detail": "path=china_cacao_registry/mapa_all_brazil.csv branch=docs/china-cacao-registry-portals"
     }
   ]
 }
