@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-10T20:50:47Z",
+  "updated_utc": "2026-12-11T04:07:44Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T040742Z_tokenomics",
+      "timestamp_utc": "2026-12-11T04:07:42Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/671",
+      "detail": "branch=fix/sunmint-crlf-coordinate-gate changes=3"
+    },
     {
       "id": "repo_access_20261210T205045Z_dao-protocol",
       "timestamp_utc": "2026-12-10T20:50:45Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/748",
       "detail": "branch=feat/manifest-gps-from-zip changes=1"
-    },
-    {
-      "id": "repo_access_20261202T141302Z_store-interaction-attachments",
-      "timestamp_utc": "2026-12-02T14:13:02Z",
-      "agent": "sophia",
-      "repo": "store_interaction_attachments",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf",
-      "detail": "path=cacao-legacy/flow-of-funds/Flow_of_Funds_Lawrence_Cacao_Legacy_20261202.pdf branch=main"
     }
   ]
 }
