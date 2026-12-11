@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T23:04:00Z",
+  "updated_utc": "2026-12-11T23:15:01Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T231459Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-11T23:14:59Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2052",
+      "detail": "branch=followups/ci-no-runner-private-repos changes=1"
+    },
     {
       "id": "repo_access_20261211T230359Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-11T23:03:59Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2016",
       "detail": "branch=docs/china-cacao-brazil-market-access-confirmed changes=1"
-    },
-    {
-      "id": "repo_access_20261202T214015Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T21:40:15Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2015 method=squash"
     }
   ]
 }
