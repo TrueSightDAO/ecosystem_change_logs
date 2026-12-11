@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T20:18:39Z",
+  "updated_utc": "2026-12-11T20:32:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T203253Z_lineage-assets",
+      "timestamp_utc": "2026-12-11T20:32:53Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=40 method=squash"
+    },
     {
       "id": "repo_access_20261211T201837Z_dao-protocol",
       "timestamp_utc": "2026-12-11T20:18:37Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=749 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T194144Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T19:41:44Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2012 method=squash"
     }
   ]
 }
