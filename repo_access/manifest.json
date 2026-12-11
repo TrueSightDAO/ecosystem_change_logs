@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T19:27:20Z",
+  "updated_utc": "2026-12-11T20:18:39Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T201837Z_dao-protocol",
+      "timestamp_utc": "2026-12-11T20:18:37Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=210 method=squash"
+    },
     {
       "id": "repo_access_20261211T192718Z_dao-protocol",
       "timestamp_utc": "2026-12-11T19:27:18Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2012 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T194132Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T19:41:32Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2012",
-      "detail": "branch=docs/supvan-not-a-shipping-label-printer changes=2"
     }
   ]
 }
