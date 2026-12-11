@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T08:06:12Z",
+  "updated_utc": "2026-12-11T17:57:58Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T175756Z_dao-protocol",
+      "timestamp_utc": "2026-12-11T17:57:56Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=208 method=squash"
+    },
     {
       "id": "repo_access_20261211T080610Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-11T08:06:10Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2011 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T185017Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T18:50:17Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2010 method=squash"
     }
   ]
 }
