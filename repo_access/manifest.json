@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T22:08:46Z",
+  "updated_utc": "2026-12-11T22:09:06Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T220904Z_lineage-assets",
+      "timestamp_utc": "2026-12-11T22:09:04Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=41 method=squash"
+    },
     {
       "id": "repo_access_20261211T220844Z_lineage-assets",
       "timestamp_utc": "2026-12-11T22:08:44Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2014 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T205348Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T20:53:48Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2015",
-      "detail": "branch=docs/china-cacao-guide-two-door-followup changes=1"
     }
   ]
 }
