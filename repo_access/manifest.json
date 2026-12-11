@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T22:09:06Z",
+  "updated_utc": "2026-12-11T22:30:10Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T223008Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-11T22:30:08Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=380 method=squash"
+    },
     {
       "id": "repo_access_20261211T220904Z_lineage-assets",
       "timestamp_utc": "2026-12-11T22:09:04Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2015 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T205402Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T20:54:02Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2014 method=squash"
     }
   ]
 }
