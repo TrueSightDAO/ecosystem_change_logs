@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T05:55:28Z",
+  "updated_utc": "2026-12-11T08:06:12Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T080610Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-11T08:06:10Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=377 method=squash"
+    },
     {
       "id": "repo_access_20261211T055526Z_agentic-ai-context",
       "timestamp_utc": "2026-12-11T05:55:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2010 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T185003Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T18:50:03Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2011",
-      "detail": "branch=docs/qr-cap-hardware-provenance changes=1"
     }
   ]
 }
