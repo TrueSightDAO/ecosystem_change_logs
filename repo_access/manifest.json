@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T05:55:16Z",
+  "updated_utc": "2026-12-11T05:55:28Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T055526Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-11T05:55:26Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2051 method=squash"
+    },
     {
       "id": "repo_access_20261211T055515Z_agentic-ai-context",
       "timestamp_utc": "2026-12-11T05:55:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2011",
       "detail": "branch=docs/qr-cap-hardware-provenance changes=1"
-    },
-    {
-      "id": "repo_access_20261202T184932Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T18:49:32Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2010",
-      "detail": "branch=docs/supvan-t50m-recorded changes=2"
     }
   ]
 }
