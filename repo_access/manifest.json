@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T21:54:19Z",
+  "updated_utc": "2026-12-11T22:08:46Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T220844Z_lineage-assets",
+      "timestamp_utc": "2026-12-11T22:08:44Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/pull/41",
+      "detail": "branch=docs/pepper-in-edgar-runbook changes=3"
+    },
     {
       "id": "repo_access_20261211T215417Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-11T21:54:17Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2015",
       "detail": "branch=docs/china-cacao-guide-two-door-followup changes=1"
-    },
-    {
-      "id": "repo_access_20261202T205256Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-02T20:52:56Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/docs/china-cacao-registry-portals/china_cacao_registry/cocoa_suppliers_worldwide.csv",
-      "detail": "path=china_cacao_registry/cocoa_suppliers_worldwide.csv branch=docs/china-cacao-registry-portals"
     }
   ]
 }
