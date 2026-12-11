@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-11T20:33:03Z",
+  "updated_utc": "2026-12-11T21:10:32Z",
   "entries": [
+    {
+      "id": "repo_access_20261211T211030Z_dao-protocol",
+      "timestamp_utc": "2026-12-11T21:10:30Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/211",
+      "detail": "branch=feat/kan236-my-trees-hash changes=5"
+    },
     {
       "id": "repo_access_20261211T203301Z_truesight-autopilot",
       "timestamp_utc": "2026-12-11T20:33:01Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/752",
       "detail": "branch=fix/caption-null-subtitle-none changes=3"
-    },
-    {
-      "id": "repo_access_20261202T195931Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-02T19:59:31Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/751",
-      "detail": "branch=fix/null-subtitle-never-renders-None changes=3"
     }
   ]
 }
