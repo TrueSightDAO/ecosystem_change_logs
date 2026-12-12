@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T02:05:17Z",
+  "updated_utc": "2026-12-12T02:30:42Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T023040Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-12T02:30:40Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_beta/pull/386",
+      "detail": "branch=fix/kan232-tap-targets-chrome changes=2"
+    },
     {
       "id": "repo_access_20261212T020515Z_truesight-autopilot",
       "timestamp_utc": "2026-12-12T02:05:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=14 method=squash"
-    },
-    {
-      "id": "repo_access_20261203T055137Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-03T05:51:37Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=756 method=squash"
     }
   ]
 }
