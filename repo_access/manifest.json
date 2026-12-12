@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T04:09:20Z",
+  "updated_utc": "2026-12-12T04:09:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T040929Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-12T04:09:29Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2055 method=squash"
+    },
     {
       "id": "repo_access_20261212T040919Z_agentic-ai-context",
       "timestamp_utc": "2026-12-12T04:09:19Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2021 method=squash"
-    },
-    {
-      "id": "repo_access_20261203T215525Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-03T21:55:25Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2021",
-      "detail": "branch=docs/editorial-tone-2-6-positive-assertion-product-copy changes=2"
     }
   ]
 }
