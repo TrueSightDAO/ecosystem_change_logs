@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T23:07:15Z",
+  "updated_utc": "2026-12-12T23:08:13Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T230811Z_dao-protocol",
+      "timestamp_utc": "2026-12-12T23:08:11Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=214 method=squash"
+    },
     {
       "id": "repo_access_20261212T230713Z_dao-protocol",
       "timestamp_utc": "2026-12-12T23:07:13Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1150",
       "detail": "branch=fix/kan186-stripe-empty-description changes=3"
-    },
-    {
-      "id": "repo_access_20261205T003419Z_github",
-      "timestamp_utc": "2026-12-05T00:34:19Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png",
-      "detail": "path=assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png branch=main"
     }
   ]
 }
