@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T23:29:58Z",
+  "updated_utc": "2026-12-12T23:30:06Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T233005Z_dapp-beta",
+      "timestamp_utc": "2026-12-12T23:30:05Z",
+      "agent": "sophia",
+      "repo": "dapp_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=156 method=squash"
+    },
     {
       "id": "repo_access_20261212T232956Z_dao-protocol",
       "timestamp_utc": "2026-12-12T23:29:56Z",
@@ -2183,17 +2194,6 @@
     {
       "id": "repo_access_20261205T013816Z_truesight-autopilot",
       "timestamp_utc": "2026-12-05T01:38:16Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=763 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T012329Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T01:23:29Z",
       "agent": "sophia",
       "repo": "truesight_autopilot",
       "action": "merge_pr",
