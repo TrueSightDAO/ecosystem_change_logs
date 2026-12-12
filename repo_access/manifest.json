@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T03:03:24Z",
+  "updated_utc": "2026-12-12T03:03:34Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T030333Z_dao-protocol",
+      "timestamp_utc": "2026-12-12T03:03:33Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=212 method=squash"
+    },
     {
       "id": "repo_access_20261212T030322Z_dao-protocol",
       "timestamp_utc": "2026-12-12T03:03:22Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "branch=feat/extract-watermark-gps changes=1"
-    },
-    {
-      "id": "repo_access_20261203T111315Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-03T11:13:15Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=755 method=squash"
     }
   ]
 }
