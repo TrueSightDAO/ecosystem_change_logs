@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T18:51:54Z",
+  "updated_utc": "2026-12-12T20:04:45Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T200443Z_lineage-assets",
+      "timestamp_utc": "2026-12-12T20:04:43Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=43 method=squash"
+    },
     {
       "id": "repo_access_20261212T185152Z_lineage-assets",
       "timestamp_utc": "2026-12-12T18:51:52Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2022",
       "detail": "branch=report/2026-12-03-oscar-cacao-costing changes=1"
-    },
-    {
-      "id": "repo_access_20261203T232947Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-03T23:29:47Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/main/reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf",
-      "detail": "path=reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf branch=main"
     }
   ]
 }
