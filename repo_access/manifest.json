@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T00:29:55Z",
+  "updated_utc": "2026-12-12T00:35:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T003553Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-12T00:35:53Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2054",
+      "detail": "branch=followup/chocolate-phase2-escalate-20261213 changes=2"
+    },
     {
       "id": "repo_access_20261212T002954Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-12T00:29:54Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=372 method=squash"
-    },
-    {
-      "id": "repo_access_20261203T012017Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-03T01:20:17Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=754 method=squash"
     }
   ]
 }
