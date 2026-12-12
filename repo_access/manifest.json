@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T23:29:02Z",
+  "updated_utc": "2026-12-12T23:29:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T232942Z_dao-protocol",
+      "timestamp_utc": "2026-12-12T23:29:42Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/215",
+      "detail": "branch=feat/kan-262-buyer-email-sales-event changes=3"
+    },
     {
       "id": "repo_access_20261212T232900Z_dapp-beta",
       "timestamp_utc": "2026-12-12T23:29:00Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/763",
       "detail": "branch=feat/kan-wip-cap-two-in-progress changes=7"
-    },
-    {
-      "id": "repo_access_20261205T011336Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T01:13:36Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=197 method=squash"
     }
   ]
 }
