@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261212T212802Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-12T21:28:02Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/794",
+  "detail": "branch=feat/kan-262-sales-tool-buyer-name changes=6"
+}
