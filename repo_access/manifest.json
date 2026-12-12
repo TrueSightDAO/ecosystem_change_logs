@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T20:53:21Z",
+  "updated_utc": "2026-12-12T21:11:11Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T211109Z_tokenomics",
+      "timestamp_utc": "2026-12-12T21:11:09Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/672",
+      "detail": "branch=feat/kan-262-buyer-identity-qr-sales changes=14"
+    },
     {
       "id": "repo_access_20261212T205320Z_truesight-autopilot",
       "timestamp_utc": "2026-12-12T20:53:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=761 method=squash"
-    },
-    {
-      "id": "repo_access_20261204T175656Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-04T17:56:56Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/760",
-      "detail": "branch=fix/signature-mark-module changes=3"
     }
   ]
 }
