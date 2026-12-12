@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T22:18:09Z",
+  "updated_utc": "2026-12-12T23:07:15Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T230713Z_dao-protocol",
+      "timestamp_utc": "2026-12-12T23:07:13Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/214",
+      "detail": "branch=fix/kan-261-optional-buyer-fields changes=8"
+    },
     {
       "id": "repo_access_20261212T221807Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-12T22:18:07Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png",
       "detail": "path=assets/capital_injection_elizabeth_wong_zelle_20261203_611a0f0d165e4b85997dcc570a5a5bea.png branch=main"
-    },
-    {
-      "id": "repo_access_20261205T003357Z_sentiment-importer",
-      "timestamp_utc": "2026-12-05T00:33:57Z",
-      "agent": "sophia",
-      "repo": "sentiment_importer",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=1149 method=squash"
     }
   ]
 }
