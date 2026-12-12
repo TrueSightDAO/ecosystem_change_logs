@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T07:44:10Z",
+  "updated_utc": "2026-12-12T18:51:54Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T185152Z_lineage-assets",
+      "timestamp_utc": "2026-12-12T18:51:52Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=42 method=squash"
+    },
     {
       "id": "repo_access_20261212T074409Z_agentic-ai-context",
       "timestamp_utc": "2026-12-12T07:44:09Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/main/reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf",
       "detail": "path=reports/2026-12-03_108kg_Oscar_cacao_costing_breakdown.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261203T231613Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-03T23:16:13Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=373 method=squash"
     }
   ]
 }
