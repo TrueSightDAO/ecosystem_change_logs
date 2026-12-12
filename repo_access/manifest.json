@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T23:22:34Z",
+  "updated_utc": "2026-12-12T23:29:02Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T232900Z_dapp-beta",
+      "timestamp_utc": "2026-12-12T23:29:00Z",
+      "agent": "sophia",
+      "repo": "dapp_beta",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dapp_beta/pull/156",
+      "detail": "branch=feat/kan-262-buyer-name-sales-form-v2 changes=8"
+    },
     {
       "id": "repo_access_20261212T232232Z_dapp-beta",
       "timestamp_utc": "2026-12-12T23:22:32Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=197 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T011324Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T01:13:24Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/197",
-      "detail": "branch=fix/shipping-rates-error-status-codes changes=4"
     }
   ]
 }
