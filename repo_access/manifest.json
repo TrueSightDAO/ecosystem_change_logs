@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T03:03:34Z",
+  "updated_utc": "2026-12-12T03:21:56Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T032154Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-12T03:21:54Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2055",
+      "detail": "branch=design/my-trees-unlinked-and-guardian-lifecycle changes=1"
+    },
     {
       "id": "repo_access_20261212T030333Z_dao-protocol",
       "timestamp_utc": "2026-12-12T03:03:33Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/758",
       "detail": "branch=feat/extract-watermark-gps-v2 changes=3"
-    },
-    {
-      "id": "repo_access_20261203T122511Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-03T12:25:11Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "branch=feat/extract-watermark-gps changes=1"
     }
   ]
 }
