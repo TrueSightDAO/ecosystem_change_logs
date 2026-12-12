@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T03:38:21Z",
+  "updated_utc": "2026-12-12T03:39:27Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T033926Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-12T03:39:26Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2056",
+      "detail": "branch=fix/handoff-index-drift-20261212 changes=2"
+    },
     {
       "id": "repo_access_20261212T033820Z_agentic-ai-context",
       "timestamp_utc": "2026-12-12T03:38:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/661",
       "detail": "branch=fix/optional-field-label-leak changes=4"
-    },
-    {
-      "id": "repo_access_20261203T122915Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-03T12:29:15Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=757 method=squash"
     }
   ]
 }
