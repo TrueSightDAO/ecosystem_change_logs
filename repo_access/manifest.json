@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T21:28:04Z",
+  "updated_utc": "2026-12-12T21:28:12Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T212810Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-12T21:28:10Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=794 method=squash"
+    },
     {
       "id": "repo_access_20261212T212802Z_truesight-autopilot",
       "timestamp_utc": "2026-12-12T21:28:02Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=1148 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T002137Z_sentiment-importer",
-      "timestamp_utc": "2026-12-05T00:21:37Z",
-      "agent": "sophia",
-      "repo": "sentiment_importer",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1149",
-      "detail": "branch=fix/kan-186-meta-checkout-github-pages-catalog changes=8"
     }
   ]
 }
