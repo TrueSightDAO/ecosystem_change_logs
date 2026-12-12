@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T00:15:37Z",
+  "updated_utc": "2026-12-12T00:27:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T002706Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-12T00:27:06Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=384 method=squash"
+    },
     {
       "id": "repo_access_20261212T001535Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-12T00:15:35Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=13 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T223627Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-02T22:36:27Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/753",
-      "detail": "branch=fix/brand-degrade-logos-keep-title changes=3"
     }
   ]
 }
