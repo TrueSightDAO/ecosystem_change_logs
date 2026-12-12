@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T21:12:00Z",
+  "updated_utc": "2026-12-12T21:22:46Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T212244Z_lineage-assets",
+      "timestamp_utc": "2026-12-12T21:22:44Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=45 method=squash"
+    },
     {
       "id": "repo_access_20261212T211158Z_lineage-assets",
       "timestamp_utc": "2026-12-12T21:11:58Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1148",
       "detail": "branch=fix/kan-186-version-control-edgar-nginx changes=1"
-    },
-    {
-      "id": "repo_access_20261205T001306Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T00:13:06Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=761 method=squash"
     }
   ]
 }
