@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T00:27:08Z",
+  "updated_utc": "2026-12-12T00:29:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T002954Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-12T00:29:54Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=385 method=squash"
+    },
     {
       "id": "repo_access_20261212T002706Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-12T00:27:06Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=754 method=squash"
-    },
-    {
-      "id": "repo_access_20261202T225945Z_farm-media-manifests",
-      "timestamp_utc": "2026-12-02T22:59:45Z",
-      "agent": "sophia",
-      "repo": "farm_media_manifests",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=13 method=squash"
     }
   ]
 }
