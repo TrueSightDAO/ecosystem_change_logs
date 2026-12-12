@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T21:11:30Z",
+  "updated_utc": "2026-12-12T21:12:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T211158Z_lineage-assets",
+      "timestamp_utc": "2026-12-12T21:11:58Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=44 method=squash"
+    },
     {
       "id": "repo_access_20261212T211128Z_tokenomics",
       "timestamp_utc": "2026-12-12T21:11:28Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=761 method=squash"
-    },
-    {
-      "id": "repo_access_20261204T235543Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-04T23:55:43Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/762",
-      "detail": "branch=fix/kan-185-crash-instrumentation-and-claim-recovery changes=9"
     }
   ]
 }
