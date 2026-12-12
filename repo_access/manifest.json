@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-12T03:39:35Z",
+  "updated_utc": "2026-12-12T04:09:20Z",
   "entries": [
+    {
+      "id": "repo_access_20261212T040919Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-12T04:09:19Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/design/my-trees-unlinked-and-guardian-lifecycle/designs/MY_TREES_GUARDIAN_LIFECYCLE.md",
+      "detail": "path=designs/MY_TREES_GUARDIAN_LIFECYCLE.md branch=design/my-trees-unlinked-and-guardian-lifecycle"
+    },
     {
       "id": "repo_access_20261212T033934Z_agentic-ai-context",
       "timestamp_utc": "2026-12-12T03:39:34Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2021",
       "detail": "branch=docs/editorial-tone-2-6-positive-assertion-product-copy changes=2"
-    },
-    {
-      "id": "repo_access_20261203T215058Z_tokenomics",
-      "timestamp_utc": "2026-12-03T21:50:58Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=661 method=squash"
     }
   ]
 }
