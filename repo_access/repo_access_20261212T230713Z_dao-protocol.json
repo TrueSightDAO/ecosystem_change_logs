@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261212T230713Z_dao-protocol",
+  "timestamp_utc": "2026-12-12T23:07:13Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/214",
+  "detail": "branch=fix/kan-261-optional-buyer-fields changes=8"
+}
