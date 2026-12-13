@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261213T083536Z_farm-media-manifests",
+  "timestamp_utc": "2026-12-13T08:35:36Z",
+  "agent": "sophia",
+  "repo": "farm_media_manifests",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=19 method=squash"
+}
