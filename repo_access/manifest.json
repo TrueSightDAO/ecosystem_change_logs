@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T01:27:31Z",
+  "updated_utc": "2026-12-13T01:29:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T012954Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T01:29:54Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=216 method=squash"
+    },
     {
       "id": "repo_access_20261213T012729Z_dao-protocol",
       "timestamp_utc": "2026-12-13T01:27:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=198 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T014740Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T01:47:40Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/198",
-      "detail": "branch=fix/shipping-require-destination changes=7"
     }
   ]
 }
