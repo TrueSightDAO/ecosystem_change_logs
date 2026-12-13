@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T01:47:31Z",
+  "updated_utc": "2026-12-13T02:08:09Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T020807Z_store-interaction-attachments",
+      "timestamp_utc": "2026-12-13T02:08:07Z",
+      "agent": "sophia",
+      "repo": "store_interaction_attachments",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/dao_expenses/2026-12-11_pirateship_476046646_6.52.pdf",
+      "detail": "path=dao_expenses/2026-12-11_pirateship_476046646_6.52.pdf branch=main"
+    },
     {
       "id": "repo_access_20261213T014729Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T01:47:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=199 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T015645Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T01:56:45Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/199",
-      "detail": "branch=feat/shop-checkout-session-on-dao-protocol changes=5"
     }
   ]
 }
