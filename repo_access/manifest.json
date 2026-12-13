@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T04:56:12Z",
+  "updated_utc": "2026-12-13T05:00:42Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T050039Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-13T05:00:39Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2058",
+      "detail": "branch=chore/facet-toggle-44px-followup changes=1"
+    },
     {
       "id": "repo_access_20261213T045610Z_farm-media-manifests",
       "timestamp_utc": "2026-12-13T04:56:10Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/664",
       "detail": "branch=fix/kan-208-canonical-ledger-url changes=6"
-    },
-    {
-      "id": "repo_access_20261205T024103Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T02:41:03Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/202",
-      "detail": "branch=chore/gitignore-service-account-keys changes=2"
     }
   ]
 }
