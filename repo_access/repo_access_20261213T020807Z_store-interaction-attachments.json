@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261213T020807Z_store-interaction-attachments",
+  "timestamp_utc": "2026-12-13T02:08:07Z",
+  "agent": "sophia",
+  "repo": "store_interaction_attachments",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/dao_expenses/2026-12-11_pirateship_476046646_6.52.pdf",
+  "detail": "path=dao_expenses/2026-12-11_pirateship_476046646_6.52.pdf branch=main"
+}
