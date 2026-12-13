@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261213T083641Z_tokenomics",
+  "timestamp_utc": "2026-12-13T08:36:41Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/674",
+  "detail": "branch=test/kan251-guardian-email-col-aj-tests changes=2"
+}
