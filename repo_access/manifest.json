@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T09:18:58Z",
+  "updated_utc": "2026-12-13T12:23:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T122341Z_tokenomics",
+      "timestamp_utc": "2026-12-13T12:23:41Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/677",
+      "detail": "branch=kan-239/guardian-write-guard changes=7"
+    },
     {
       "id": "repo_access_20261213T091856Z_dao-protocol",
       "timestamp_utc": "2026-12-13T09:18:56Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2033",
       "detail": "branch=sop/pert-phase-label-position changes=2"
-    },
-    {
-      "id": "repo_access_20261205T050120Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T05:01:20Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=766 method=squash"
     }
   ]
 }
