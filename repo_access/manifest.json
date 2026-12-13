@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T14:55:21Z",
+  "updated_utc": "2026-12-13T20:40:39Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T204037Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-13T20:40:37Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2063",
+      "detail": "branch=docs/followup-instagram-schedule-2026-12-13 changes=2"
+    },
     {
       "id": "repo_access_20261213T145520Z_lineage-assets",
       "timestamp_utc": "2026-12-13T14:55:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/farm-media-daemon/pull/61",
       "detail": "branch=fix/frame-publish-report-unsourced changes=3"
-    },
-    {
-      "id": "repo_access_20261205T081753Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T08:17:53Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=767 method=squash"
     }
   ]
 }
