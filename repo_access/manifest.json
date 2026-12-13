@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T08:57:13Z",
+  "updated_utc": "2026-12-13T09:09:10Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T090909Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T09:09:09Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/217",
+      "detail": "branch=feat/kan251-unit-c-guardian-gate changes=3"
+    },
     {
       "id": "repo_access_20261213T085711Z_tokenomics",
       "timestamp_utc": "2026-12-13T08:57:11Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=764 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T035651Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-05T03:56:51Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2031 method=squash"
     }
   ]
 }
