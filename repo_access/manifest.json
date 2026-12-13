@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T07:18:05Z",
+  "updated_utc": "2026-12-13T07:27:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T072659Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-13T07:26:59Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2060",
+      "detail": "branch=backlog/order-dependent-test-pollution changes=1"
+    },
     {
       "id": "repo_access_20261213T071804Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T07:18:04Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=375 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T031449Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-05T03:14:49Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_beta/pull/375",
-      "detail": "branch=feat/checkout-js-dao-first-session changes=1"
     }
   ]
 }
