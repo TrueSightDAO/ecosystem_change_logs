@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T23:37:18Z",
+  "updated_utc": "2026-12-13T23:52:11Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T235209Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-13T23:52:09Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2064 method=squash"
+    },
     {
       "id": "repo_access_20261213T233717Z_dao-protocol",
       "timestamp_utc": "2026-12-13T23:37:17Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=63 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T164805Z_farm-media-daemon",
-      "timestamp_utc": "2026-12-05T16:48:05Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/farm-media-daemon/pull/63",
-      "detail": "branch=fix/frame-publish-use-manifest-raw-url changes=6"
     }
   ]
 }
