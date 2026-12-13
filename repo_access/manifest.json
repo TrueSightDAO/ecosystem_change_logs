@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T01:29:55Z",
+  "updated_utc": "2026-12-13T01:39:00Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T013858Z_sentiment-importer",
+      "timestamp_utc": "2026-12-13T01:38:58Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1151",
+      "detail": "branch=feat/stripe-webhook-canonical-route changes=4"
+    },
     {
       "id": "repo_access_20261213T012954Z_dao-protocol",
       "timestamp_utc": "2026-12-13T01:29:54Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=763 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T014756Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T01:47:56Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=198 method=squash"
     }
   ]
 }
