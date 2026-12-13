@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T04:55:57Z",
+  "updated_utc": "2026-12-13T04:56:12Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T045610Z_farm-media-manifests",
+      "timestamp_utc": "2026-12-13T04:56:10Z",
+      "agent": "sophia",
+      "repo": "farm_media_manifests",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=18 method=squash"
+    },
     {
       "id": "repo_access_20261213T045555Z_farm-media-manifests",
       "timestamp_utc": "2026-12-13T04:55:55Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/202",
       "detail": "branch=chore/gitignore-service-account-keys changes=2"
-    },
-    {
-      "id": "repo_access_20261205T023659Z_tokenomics",
-      "timestamp_utc": "2026-12-05T02:36:59Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=663 method=squash"
     }
   ]
 }
