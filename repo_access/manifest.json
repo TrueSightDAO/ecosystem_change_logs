@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T06:27:48Z",
+  "updated_utc": "2026-12-13T06:36:12Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T063610Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-13T06:36:10Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=803 method=squash"
+    },
     {
       "id": "repo_access_20261213T062747Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T06:27:47Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/666",
       "detail": "branch=docs/schema-blocked-status changes=4"
-    },
-    {
-      "id": "repo_access_20261205T025015Z_tokenomics",
-      "timestamp_utc": "2026-12-05T02:50:15Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/665",
-      "detail": "branch=fix/kan-208-blocked-rows-fail-loud changes=8"
     }
   ]
 }
