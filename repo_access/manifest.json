@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T04:17:29Z",
+  "updated_utc": "2026-12-13T04:42:23Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T044221Z_farm-media-manifests",
+      "timestamp_utc": "2026-12-13T04:42:21Z",
+      "agent": "sophia",
+      "repo": "farm_media_manifests",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/farm_media_manifests/pull/17",
+      "detail": "branch=media/sao-jorge-generated-manifest changes=2"
+    },
     {
       "id": "repo_access_20261213T041727Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T04:17:27Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/662",
       "detail": "branch=fix/capital-injection-bare-amount changes=1"
-    },
-    {
-      "id": "repo_access_20261205T021059Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T02:10:59Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=200 method=squash"
     }
   ]
 }
