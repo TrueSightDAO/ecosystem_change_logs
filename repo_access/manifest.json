@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T09:09:10Z",
+  "updated_utc": "2026-12-13T09:09:22Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T090920Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T09:09:20Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=217 method=squash"
+    },
     {
       "id": "repo_access_20261213T090909Z_dao-protocol",
       "timestamp_utc": "2026-12-13T09:09:09Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/765",
       "detail": "branch=feat/kan-assign-blocked-on-human-to-governor changes=6"
-    },
-    {
-      "id": "repo_access_20261205T035710Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T03:57:10Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=764 method=squash"
     }
   ]
 }
