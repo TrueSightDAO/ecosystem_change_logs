@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T01:26:16Z",
+  "updated_utc": "2026-12-13T01:27:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T012729Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T01:27:29Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/blob/feat/kan-canonical-stripe-webhook/tests/test_stripe_webhook.py",
+      "detail": "path=tests/test_stripe_webhook.py branch=feat/kan-canonical-stripe-webhook"
+    },
     {
       "id": "repo_access_20261213T012614Z_dao-protocol",
       "timestamp_utc": "2026-12-13T01:26:14Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/198",
       "detail": "branch=fix/shipping-require-destination changes=7"
-    },
-    {
-      "id": "repo_access_20261205T014440Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T01:44:40Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=763 method=squash"
     }
   ]
 }
