@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T04:46:21Z",
+  "updated_utc": "2026-12-13T04:46:26Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T044624Z_generated-media-raw",
+      "timestamp_utc": "2026-12-13T04:46:24Z",
+      "agent": "sophia",
+      "repo": "generated-media-raw",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/cuts/sao-jorge-beans-to-ceremonial/agroverse/v1.json",
+      "detail": "path=cuts/sao-jorge-beans-to-ceremonial/agroverse/v1.json branch=main"
+    },
     {
       "id": "repo_access_20261213T044620Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T04:46:20Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=201 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T023139Z_dao-protocol",
-      "timestamp_utc": "2026-12-05T02:31:39Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/201",
-      "detail": "branch=fix/qr-code-check-infra-failure-503 changes=8"
     }
   ]
 }
