@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T04:42:32Z",
+  "updated_utc": "2026-12-13T04:46:21Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T044620Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-13T04:46:20Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=800 method=squash"
+    },
     {
       "id": "repo_access_20261213T044231Z_farm-media-manifests",
       "timestamp_utc": "2026-12-13T04:42:31Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/201",
       "detail": "branch=fix/qr-code-check-infra-failure-503 changes=8"
-    },
-    {
-      "id": "repo_access_20261205T023041Z_tokenomics",
-      "timestamp_utc": "2026-12-05T02:30:41Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=662 method=squash"
     }
   ]
 }
