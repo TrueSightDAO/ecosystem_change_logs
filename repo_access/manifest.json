@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T08:26:30Z",
+  "updated_utc": "2026-12-13T08:27:05Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T082703Z_tokenomics",
+      "timestamp_utc": "2026-12-13T08:27:03Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "branch=feat/kan251-tree-guardian-email-col-aj-tests changes=2"
+    },
     {
       "id": "repo_access_20261213T082628Z_tokenomics",
       "timestamp_utc": "2026-12-13T08:26:28Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2029 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T032043Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-05T03:20:43Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2029",
-      "detail": "branch=docs/confluence-chart-sop-directives changes=1"
     }
   ]
 }
