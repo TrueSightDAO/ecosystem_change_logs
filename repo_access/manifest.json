@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T09:16:31Z",
+  "updated_utc": "2026-12-13T09:18:48Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T091846Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T09:18:46Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/218",
+      "detail": "branch=feat/kan251-unit-d-client-guardian-fields changes=5"
+    },
     {
       "id": "repo_access_20261213T091630Z_tokenomics",
       "timestamp_utc": "2026-12-13T09:16:30Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2032 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T050024Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-05T05:00:24Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2032",
-      "detail": "branch=sop/pert-phase-boxing-and-rank-order changes=4"
     }
   ]
 }
