@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T00:43:07Z",
+  "updated_utc": "2026-12-13T01:26:16Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T012614Z_dao-protocol",
+      "timestamp_utc": "2026-12-13T01:26:14Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/216",
+      "detail": "branch=feat/kan-canonical-stripe-webhook changes=4"
+    },
     {
       "id": "repo_access_20261213T004305Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-13T00:43:05Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=763 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T014122Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-05T01:41:22Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=374 method=squash"
     }
   ]
 }
