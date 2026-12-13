@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T12:26:41Z",
+  "updated_utc": "2026-12-13T12:26:46Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T122645Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-13T12:26:45Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=804 method=squash"
+    },
     {
       "id": "repo_access_20261213T122639Z_truesight-autopilot",
       "timestamp_utc": "2026-12-13T12:26:39Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=767 method=squash"
-    },
-    {
-      "id": "repo_access_20261205T081413Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T08:14:13Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/767",
-      "detail": "branch=fix/guard-tree-guardian-name changes=2"
     }
   ]
 }
