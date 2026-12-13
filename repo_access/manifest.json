@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T01:39:00Z",
+  "updated_utc": "2026-12-13T01:47:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261213T014729Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-13T01:47:29Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=799 method=squash"
+    },
     {
       "id": "repo_access_20261213T013858Z_sentiment-importer",
       "timestamp_utc": "2026-12-13T01:38:58Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/199",
       "detail": "branch=feat/shop-checkout-session-on-dao-protocol changes=5"
-    },
-    {
-      "id": "repo_access_20261205T015424Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-05T01:54:24Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=763 method=squash"
     }
   ]
 }
