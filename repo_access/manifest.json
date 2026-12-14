@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T01:43:55Z",
+  "updated_utc": "2026-12-14T01:44:33Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T014431Z_dapp-beta",
+      "timestamp_utc": "2026-12-14T01:44:31Z",
+      "agent": "sophia",
+      "repo": "dapp_beta",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dapp_beta/blob/feat/kan-275-owner-buyer-guardian-fields/report_sales.html",
+      "detail": "path=report_sales.html branch=feat/kan-275-owner-buyer-guardian-fields"
+    },
     {
       "id": "repo_access_20261214T014354Z_dapp-beta",
       "timestamp_utc": "2026-12-14T01:43:54Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=768 method=squash"
-    },
-    {
-      "id": "repo_access_20261206T034239Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-06T03:42:39Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/768",
-      "detail": "branch=feat/compliance-repo-pattern changes=2"
     }
   ]
 }
