@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T222601Z_github",
+  "timestamp_utc": "2026-12-14T22:26:01Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261214_gary_teh_loves_quartzsite_gasoline.jpg",
+  "detail": "path=assets/expense_20261214_gary_teh_loves_quartzsite_gasoline.jpg branch=main"
+}
