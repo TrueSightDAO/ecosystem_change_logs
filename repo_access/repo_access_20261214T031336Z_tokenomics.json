@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T031336Z_tokenomics",
+  "timestamp_utc": "2026-12-14T03:13:36Z",
+  "agent": "sophia",
+  "repo": "tokenomics",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/678",
+  "detail": "branch=fix/kan-275-sale-writes-buyer-email-back changes=2"
+}
