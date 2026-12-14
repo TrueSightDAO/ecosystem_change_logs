@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T01:38:15Z",
+  "updated_utc": "2026-12-14T01:43:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T014354Z_dapp-beta",
+      "timestamp_utc": "2026-12-14T01:43:54Z",
+      "agent": "sophia",
+      "repo": "dapp_beta",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dapp_beta/pull/157",
+      "detail": "branch=feat/kan-275-owner-buyer-guardian-fields changes=12"
+    },
     {
       "id": "repo_access_20261214T013813Z_dao-protocol",
       "timestamp_utc": "2026-12-14T01:38:13Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/768",
       "detail": "branch=feat/compliance-repo-pattern changes=2"
-    },
-    {
-      "id": "repo_access_20261206T030859Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-06T03:08:59Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/main/PERT_KEY_MIGRATION_F5.md",
-      "detail": "path=PERT_KEY_MIGRATION_F5.md branch=main"
     }
   ]
 }
