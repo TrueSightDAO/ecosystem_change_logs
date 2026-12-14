@@ -1,7 +1,20 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T02:10:33Z",
+  "updated_utc": "2026-12-14T22:43:22Z",
   "entries": [
+    {
+      "id": "deploy_20261214T224319Z_agroverse-shop-prod",
+      "agent": "sophia",
+      "timestamp_utc": "20261214T224319Z",
+      "target_type": "prod-sync",
+      "target_id": "agroverse_shop_prod",
+      "action": "sync_beta_to_prod agroverse_shop_prod",
+      "git_ref": "",
+      "result": "success",
+      "lease_id": "L-20261214-40",
+      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_prod/commits/main",
+      "notes": "sync_beta_to_prod autopilot tool (DEPLOY_PUSH_SOP Phase 2)"
+    },
     {
       "id": "deploy_20261214T021031Z_dapp-prod",
       "agent": "sophia",
@@ -2588,19 +2601,6 @@
       "lease_id": "L-20260906-12",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/commit/af616bc5c0866849f554cdf88a5091b230c4efd4",
       "notes": "autopilot restarted onto af616bc5c0866849f554cdf88a5091b230c4efd4; marker processed on boot."
-    },
-    {
-      "id": "deploy_20260906T015316Z_agroverse-shop-prod",
-      "agent": "sophia",
-      "timestamp_utc": "20260906T015316Z",
-      "target_type": "prod-sync",
-      "target_id": "agroverse_shop_prod",
-      "action": "sync_beta_to_prod agroverse_shop_prod",
-      "git_ref": "",
-      "result": "success",
-      "lease_id": "L-20260906-12",
-      "evidence_url": "https://github.com/TrueSightDAO/agroverse_shop_prod/commits/main",
-      "notes": "sync_beta_to_prod autopilot tool (DEPLOY_PUSH_SOP Phase 2)"
     }
   ]
 }
