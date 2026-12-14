@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-13T23:57:31Z",
+  "updated_utc": "2026-12-14T00:04:33Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T000432Z_dao-protocol",
+      "timestamp_utc": "2026-12-14T00:04:32Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/221",
+      "detail": "branch=fix/kan-239-guardian-authority-tiers changes=8"
+    },
     {
       "id": "repo_access_20261213T235729Z_dao-protocol",
       "timestamp_utc": "2026-12-13T23:57:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/cacao-seed-to-cup-site",
       "detail": "org=TrueSightDAO private=True"
-    },
-    {
-      "id": "repo_access_20261205T195413Z_farm-media-daemon",
-      "timestamp_utc": "2026-12-05T19:54:13Z",
-      "agent": "sophia",
-      "repo": "farm-media-daemon",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=64 method=squash"
     }
   ]
 }
