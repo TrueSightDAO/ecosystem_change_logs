@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T01:49:58Z",
+  "updated_utc": "2026-12-14T01:50:15Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T015014Z_sentiment-importer",
+      "timestamp_utc": "2026-12-14T01:50:14Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=1154 method=squash"
+    },
     {
       "id": "repo_access_20261214T014956Z_sentiment-importer",
       "timestamp_utc": "2026-12-14T01:49:56Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2034",
       "detail": "branch=research/hedonic-price-modelling-cacao-tcm changes=1"
-    },
-    {
-      "id": "repo_access_20261206T232551Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-06T23:25:51Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=769 method=squash"
     }
   ]
 }
