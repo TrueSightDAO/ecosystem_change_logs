@@ -1,0 +1,10 @@
+{
+  "id": "L-20261214-40",
+  "agent": "sophia",
+  "target_type": "prod-sync",
+  "target_id": "dapp_prod",
+  "action": "sync_beta_to_prod dapp_prod",
+  "started_utc": "2026-12-14T02:10:28Z",
+  "ttl_minutes": 30,
+  "status": "open"
+}
