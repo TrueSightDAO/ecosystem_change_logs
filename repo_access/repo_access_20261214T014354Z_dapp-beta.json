@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T014354Z_dapp-beta",
+  "timestamp_utc": "2026-12-14T01:43:54Z",
+  "agent": "sophia",
+  "repo": "dapp_beta",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dapp_beta/pull/157",
+  "detail": "branch=feat/kan-275-owner-buyer-guardian-fields changes=12"
+}
