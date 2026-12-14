@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T014431Z_dapp-beta",
+  "timestamp_utc": "2026-12-14T01:44:31Z",
+  "agent": "sophia",
+  "repo": "dapp_beta",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dapp_beta/blob/feat/kan-275-owner-buyer-guardian-fields/report_sales.html",
+  "detail": "path=report_sales.html branch=feat/kan-275-owner-buyer-guardian-fields"
+}
