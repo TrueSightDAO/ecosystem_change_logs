@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T013755Z_sentiment-importer",
+  "timestamp_utc": "2026-12-14T01:37:55Z",
+  "agent": "sophia",
+  "repo": "sentiment_importer",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=1152 method=squash"
+}
