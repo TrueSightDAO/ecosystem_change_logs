@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T01:45:09Z",
+  "updated_utc": "2026-12-14T01:45:19Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T014517Z_sentiment-importer",
+      "timestamp_utc": "2026-12-14T01:45:17Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=1153 method=squash"
+    },
     {
       "id": "repo_access_20261214T014507Z_sentiment-importer",
       "timestamp_utc": "2026-12-14T01:45:07Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/contributions/2026-12-06/Michael_Johnson_taste_panel_and_US_distribution_insights.pdf",
       "detail": "path=contributions/2026-12-06/Michael_Johnson_taste_panel_and_US_distribution_insights.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261206T212635Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-06T21:26:35Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/769",
-      "detail": "branch=fix/backfill-raw-url-stem-resolution changes=8"
     }
   ]
 }
