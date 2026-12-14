@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T15:03:18Z",
+  "updated_utc": "2026-12-14T22:26:03Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T222601Z_github",
+      "timestamp_utc": "2026-12-14T22:26:01Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261214_gary_teh_loves_quartzsite_gasoline.jpg",
+      "detail": "path=assets/expense_20261214_gary_teh_loves_quartzsite_gasoline.jpg branch=main"
+    },
     {
       "id": "repo_access_20261214T150316Z_truesight-autopilot",
       "timestamp_utc": "2026-12-14T15:03:16Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/773",
       "detail": "branch=feat/kan-226-perspective-cli changes=2"
-    },
-    {
-      "id": "repo_access_20261207T090754Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-07T09:07:54Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=771 method=squash"
     }
   ]
 }
