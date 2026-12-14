@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T015317Z_dapp-beta",
+  "timestamp_utc": "2026-12-14T01:53:17Z",
+  "agent": "sophia",
+  "repo": "dapp_beta",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=157 method=squash"
+}
