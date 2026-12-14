@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261214T150316Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-14T15:03:16Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "open_fix_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/807",
+  "detail": "fix_agent.run_simple"
+}
