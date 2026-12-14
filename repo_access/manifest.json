@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T00:04:33Z",
+  "updated_utc": "2026-12-14T01:37:44Z",
   "entries": [
+    {
+      "id": "repo_access_20261214T013742Z_sentiment-importer",
+      "timestamp_utc": "2026-12-14T01:37:42Z",
+      "agent": "sophia",
+      "repo": "sentiment_importer",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/sentiment_importer/pull/1152",
+      "detail": "branch=fix/stripe-webhook-always-render changes=3"
+    },
     {
       "id": "repo_access_20261214T000432Z_dao-protocol",
       "timestamp_utc": "2026-12-14T00:04:32Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/cacao-seed-to-cup-site/blob/main/index.html",
       "detail": "path=index.html branch=main"
-    },
-    {
-      "id": "repo_access_20261206T001239Z_cacao-seed-to-cup-site",
-      "timestamp_utc": "2026-12-06T00:12:39Z",
-      "agent": "sophia",
-      "repo": "cacao-seed-to-cup-site",
-      "action": "create_repo",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/cacao-seed-to-cup-site",
-      "detail": "org=TrueSightDAO private=True"
     }
   ]
 }
