@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-14T22:55:36Z",
+  "updated_utc": "2026-12-15T13:41:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T134106Z_lineage-assets",
+      "timestamp_utc": "2026-12-15T13:41:06Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/pull/46",
+      "detail": "branch=feat/kan-276-pending-block changes=5"
+    },
     {
       "id": "repo_access_20261214T225534Z_truesight-autopilot",
       "timestamp_utc": "2026-12-14T22:55:34Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG",
       "detail": "path=assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG branch=main"
-    },
-    {
-      "id": "repo_access_20261207T154429Z_github",
-      "timestamp_utc": "2026-12-07T15:44:29Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_flight_lax_cgk.pdf",
-      "detail": "path=assets/expense_20261207_gary_teh_expedia_flight_lax_cgk.pdf branch=main"
     }
   ]
 }
