@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T13:41:08Z",
+  "updated_utc": "2026-12-15T13:45:28Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T134526Z_tokenomics",
+      "timestamp_utc": "2026-12-15T13:45:26Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/679",
+      "detail": "branch=feat/google-api-recurring-tokenization changes=2"
+    },
     {
       "id": "repo_access_20261215T134106Z_lineage-assets",
       "timestamp_utc": "2026-12-15T13:41:06Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf",
       "detail": "path=assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261207T154434Z_github",
-      "timestamp_utc": "2026-12-07T15:44:34Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG",
-      "detail": "path=assets/expense_20261207_gary_teh_expedia_flight_lax_cgk_itinerary.PNG branch=main"
     }
   ]
 }
