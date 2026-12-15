@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261215T160253Z_notarizations",
+  "timestamp_utc": "2026-12-15T16:02:53Z",
+  "agent": "sophia",
+  "repo": "notarizations",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/notarizations/blob/main/20261215160225_cic_lap-1598.2026_fazenda-cleide_lab_report.pdf",
+  "detail": "path=20261215160225_cic_lap-1598.2026_fazenda-cleide_lab_report.pdf branch=main"
+}
