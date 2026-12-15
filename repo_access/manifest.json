@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T13:45:28Z",
+  "updated_utc": "2026-12-15T13:45:48Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T134546Z_tokenomics",
+      "timestamp_utc": "2026-12-15T13:45:46Z",
+      "agent": "sophia",
+      "repo": "tokenomics",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=679 method=squash"
+    },
     {
       "id": "repo_access_20261215T134526Z_tokenomics",
       "timestamp_utc": "2026-12-15T13:45:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg",
       "detail": "path=assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261207T154918Z_github",
-      "timestamp_utc": "2026-12-07T15:49:18Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf",
-      "detail": "path=assets/expense_20261207_gary_teh_expedia_lax_cgk.pdf branch=main"
     }
   ]
 }
