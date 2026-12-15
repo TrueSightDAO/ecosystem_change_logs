@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261215T160235Z_notarizations",
+  "timestamp_utc": "2026-12-15T16:02:35Z",
+  "agent": "sophia",
+  "repo": "notarizations",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/notarizations/blob/main/20261215160225_cic_lap-1595.2026_fazenda-dona-rosa_lab_report.pdf",
+  "detail": "path=20261215160225_cic_lap-1595.2026_fazenda-dona-rosa_lab_report.pdf branch=main"
+}
