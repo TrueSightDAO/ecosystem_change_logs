@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T13:45:48Z",
+  "updated_utc": "2026-12-15T14:40:23Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T144022Z_lineage-assets",
+      "timestamp_utc": "2026-12-15T14:40:22Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=46 method=squash"
+    },
     {
       "id": "repo_access_20261215T134546Z_tokenomics",
       "timestamp_utc": "2026-12-15T13:45:46Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=774 method=squash"
-    },
-    {
-      "id": "repo_access_20261207T154923Z_github",
-      "timestamp_utc": "2026-12-07T15:49:23Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg",
-      "detail": "path=assets/screenshot_20261207_gary_teh_rusmin_video_call.jpg branch=main"
     }
   ]
 }
