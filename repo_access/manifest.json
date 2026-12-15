@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T16:02:54Z",
+  "updated_utc": "2026-12-15T16:02:59Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T160257Z_notarizations",
+      "timestamp_utc": "2026-12-15T16:02:57Z",
+      "agent": "sophia",
+      "repo": "notarizations",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/notarizations/blob/main/20261215160225_cic_lap-1599.2026_cacao-nibs_lab_report.pdf",
+      "detail": "path=20261215160225_cic_lap-1599.2026_cacao-nibs_lab_report.pdf branch=main"
+    },
     {
       "id": "repo_access_20261215T160253Z_notarizations",
       "timestamp_utc": "2026-12-15T16:02:53Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2036",
       "detail": "branch=docs/gcp-project-capability-record changes=1"
-    },
-    {
-      "id": "repo_access_20261207T212732Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-07T21:27:32Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=776 method=squash"
     }
   ]
 }
