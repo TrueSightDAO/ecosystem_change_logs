@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T14:40:23Z",
+  "updated_utc": "2026-12-15T16:02:33Z",
   "entries": [
+    {
+      "id": "repo_access_20261215T160231Z_notarizations",
+      "timestamp_utc": "2026-12-15T16:02:31Z",
+      "agent": "sophia",
+      "repo": "notarizations",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/notarizations/blob/main/20261215160225_cic_lap-1594.2026_fazenda-santa-rosa_lab_report.pdf",
+      "detail": "path=20261215160225_cic_lap-1594.2026_fazenda-santa-rosa_lab_report.pdf branch=main"
+    },
     {
       "id": "repo_access_20261215T144022Z_lineage-assets",
       "timestamp_utc": "2026-12-15T14:40:22Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/775",
       "detail": "branch=feat/map-zip-blob-backup changes=6"
-    },
-    {
-      "id": "repo_access_20261207T190003Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-07T19:00:03Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=774 method=squash"
     }
   ]
 }
