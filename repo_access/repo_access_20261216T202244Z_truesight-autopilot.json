@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261216T202244Z_truesight-autopilot",
+  "timestamp_utc": "2026-12-16T20:22:44Z",
+  "agent": "sophia",
+  "repo": "truesight_autopilot",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/811",
+  "detail": "branch=fix/qr-update-guardian-on-sold-qr changes=3"
+}
