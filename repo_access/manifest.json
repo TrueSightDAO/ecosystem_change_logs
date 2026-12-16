@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-16T00:30:31Z",
+  "updated_utc": "2026-12-16T20:22:45Z",
   "entries": [
+    {
+      "id": "repo_access_20261216T202244Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-16T20:22:44Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/pull/811",
+      "detail": "branch=fix/qr-update-guardian-on-sold-qr changes=3"
+    },
     {
       "id": "repo_access_20261216T003030Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-16T00:30:30Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf",
       "detail": "path=receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261207T213330Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-07T21:33:30Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2037 method=squash"
     }
   ]
 }
