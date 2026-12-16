@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-16T20:22:45Z",
+  "updated_utc": "2026-12-16T20:23:23Z",
   "entries": [
+    {
+      "id": "repo_access_20261216T202322Z_lineage-assets",
+      "timestamp_utc": "2026-12-16T20:23:22Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_4__cert.pdf",
+      "detail": "path=certs/2024_20261027_4__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261216T202244Z_truesight-autopilot",
       "timestamp_utc": "2026-12-16T20:22:44Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250444404-kirsten-to-gary-20261117.pdf",
       "detail": "path=receipts/shipping/usps-9334611043900250444404-kirsten-to-gary-20261117.pdf branch=main"
-    },
-    {
-      "id": "repo_access_20261207T222520Z_store-interaction-attachments",
-      "timestamp_utc": "2026-12-07T22:25:20Z",
-      "agent": "sophia",
-      "repo": "store_interaction_attachments",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf",
-      "detail": "path=receipts/shipping/usps-9334611043900250455400-kirsten-to-gary-20261117.pdf branch=main"
     }
   ]
 }
