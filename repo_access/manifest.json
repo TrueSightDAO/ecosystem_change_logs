@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-15T18:40:28Z",
+  "updated_utc": "2026-12-16T00:30:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261216T003030Z_agroverse-shop-beta",
+      "timestamp_utc": "2026-12-16T00:30:30Z",
+      "agent": "sophia",
+      "repo": "agroverse_shop_beta",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=393 method=squash"
+    },
     {
       "id": "repo_access_20261215T184026Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-15T18:40:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2037 method=squash"
-    },
-    {
-      "id": "repo_access_20261207T213317Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-07T21:33:17Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2037",
-      "detail": "branch=docs/gcp-billing-focus-record changes=11"
     }
   ]
 }
