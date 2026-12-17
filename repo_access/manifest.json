@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-17T17:45:14Z",
+  "updated_utc": "2026-12-17T18:47:47Z",
   "entries": [
+    {
+      "id": "repo_access_20261217T184745Z_takedown-quarantine-raw",
+      "timestamp_utc": "2026-12-17T18:47:45Z",
+      "agent": "sophia",
+      "repo": "takedown-quarantine-raw",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/takedown-quarantine-raw/pull/3",
+      "detail": "branch=update/2026-12-17-uyuyorumstore-siblings changes=1"
+    },
     {
       "id": "repo_access_20261217T174513Z_agent-handoffs",
       "timestamp_utc": "2026-12-17T17:45:13Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/truesight_autopilot/blob/fix/issue-cert-assets-repo-slug-overload/tests/test_issue_tree_certificate_repo_slug.py",
       "detail": "path=tests/test_issue_tree_certificate_repo_slug.py branch=fix/issue-cert-assets-repo-slug-overload"
-    },
-    {
-      "id": "repo_access_20261208T041523Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-08T04:15:23Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=777 method=squash"
     }
   ]
 }
