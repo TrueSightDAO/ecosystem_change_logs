@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261217T164338Z_takedown-quarantine-raw",
+  "timestamp_utc": "2026-12-17T16:43:38Z",
+  "agent": "sophia",
+  "repo": "takedown-quarantine-raw",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/takedown-quarantine-raw/pull/2",
+  "detail": "branch=update/2026-12-17-uyuyorumstore-removed changes=2"
+}
