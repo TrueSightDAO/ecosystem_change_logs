@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261217T194916Z_takedown-quarantine-raw",
+  "timestamp_utc": "2026-12-17T19:49:16Z",
+  "agent": "sophia",
+  "repo": "takedown-quarantine-raw",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/takedown-quarantine-raw/blob/main/RETENTION.md",
+  "detail": "path=RETENTION.md branch=main"
+}
