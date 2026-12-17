@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-16T21:39:56Z",
+  "updated_utc": "2026-12-17T06:01:02Z",
   "entries": [
+    {
+      "id": "repo_access_20261217T060100Z_agent-handoffs",
+      "timestamp_utc": "2026-12-17T06:01:00Z",
+      "agent": "sophia",
+      "repo": "agent_handoffs",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agent_handoffs/blob/main/handoffs/envoy_from_sophia_20261217T060059Z.json",
+      "detail": "path=handoffs/envoy_from_sophia_20261217T060059Z.json branch=main"
+    },
     {
       "id": "repo_access_20261216T213954Z_lineage-assets",
       "timestamp_utc": "2026-12-16T21:39:54Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/670",
       "detail": "branch=fix/qr-update-tracking-label-address changes=3"
-    },
-    {
-      "id": "repo_access_20261207T222541Z_store-interaction-attachments",
-      "timestamp_utc": "2026-12-07T22:25:41Z",
-      "agent": "sophia",
-      "repo": "store_interaction_attachments",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/store_interaction_attachments/blob/main/receipts/shipping/usps-9334611043900250441656-kirsten-to-gary-20261117.pdf",
-      "detail": "path=receipts/shipping/usps-9334611043900250441656-kirsten-to-gary-20261117.pdf branch=main"
     }
   ]
 }
