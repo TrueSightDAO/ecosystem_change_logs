@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-17T08:08:04Z",
+  "updated_utc": "2026-12-17T08:08:15Z",
   "entries": [
+    {
+      "id": "repo_access_20261217T080814Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-17T08:08:14Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=2066 method=squash"
+    },
     {
       "id": "repo_access_20261217T080802Z_agentic-ai-context",
       "timestamp_utc": "2026-12-17T08:08:02Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2038 method=squash"
-    },
-    {
-      "id": "repo_access_20261208T032439Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-08T03:24:39Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2038",
-      "detail": "branch=docs/followups-tracking-tab-drift-third-occurrence changes=1"
     }
   ]
 }
