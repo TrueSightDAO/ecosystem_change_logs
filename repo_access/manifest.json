@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-17T19:49:31Z",
+  "updated_utc": "2026-12-17T23:55:42Z",
   "entries": [
+    {
+      "id": "repo_access_20261217T235540Z_lineage-assets",
+      "timestamp_utc": "2026-12-17T23:55:40Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024OSCAR_20250826_NIBS_31__cert.pdf",
+      "detail": "path=certs/2024OSCAR_20250826_NIBS_31__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261217T194929Z_takedown-quarantine-raw",
       "timestamp_utc": "2026-12-17T19:49:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2040",
       "detail": "branch=docs/growth-model-f5-and-agroverse changes=2"
-    },
-    {
-      "id": "repo_access_20261208T141908Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-08T14:19:08Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2039 method=squash"
     }
   ]
 }
