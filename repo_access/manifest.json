@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-17T08:08:15Z",
+  "updated_utc": "2026-12-17T09:09:55Z",
   "entries": [
+    {
+      "id": "repo_access_20261217T090954Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-17T09:09:54Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2067",
+      "detail": "branch=docs/takedown-followup-2nd-instance changes=2"
+    },
     {
       "id": "repo_access_20261217T080814Z_agentic-ai-context",
       "timestamp_utc": "2026-12-17T08:08:14Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2039 method=squash"
-    },
-    {
-      "id": "repo_access_20261208T032447Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-08T03:24:47Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2038 method=squash"
     }
   ]
 }
