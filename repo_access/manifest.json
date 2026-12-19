@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-19T15:54:16Z",
+  "updated_utc": "2026-12-19T19:22:25Z",
   "entries": [
+    {
+      "id": "repo_access_20261219T192223Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-19T19:22:23Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2068",
+      "detail": "branch=kan-295/unit1-nginx-front-door-inventory changes=1"
+    },
     {
       "id": "repo_access_20261219T155415Z_github",
       "timestamp_utc": "2026-12-19T15:54:15Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=778 method=squash"
-    },
-    {
-      "id": "repo_access_20261208T204545Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-08T20:45:45Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2046",
-      "detail": "branch=docs/growth-five-status-and-four-step-audit changes=6"
     }
   ]
 }
