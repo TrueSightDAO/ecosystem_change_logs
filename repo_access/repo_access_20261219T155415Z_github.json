@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261219T155415Z_github",
+  "timestamp_utc": "2026-12-19T15:54:15Z",
+  "agent": "sophia",
+  "repo": ".github",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261219_gary_teh_expedia_flight_hkg_lax.pdf",
+  "detail": "path=assets/expense_20261219_gary_teh_expedia_flight_hkg_lax.pdf branch=main"
+}
