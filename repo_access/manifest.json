@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-19T21:19:45Z",
+  "updated_utc": "2026-12-19T23:44:06Z",
   "entries": [
+    {
+      "id": "repo_access_20261219T234404Z_lineage-assets",
+      "timestamp_utc": "2026-12-19T23:44:04Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024OSCAR_20250826_NIBS_19__cert.pdf",
+      "detail": "path=certs/2024OSCAR_20250826_NIBS_19__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261219T211943Z_agentic-ai-context",
       "timestamp_utc": "2026-12-19T21:19:43Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=780 method=squash"
-    },
-    {
-      "id": "repo_access_20261209T031245Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-09T03:12:45Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=779 method=squash"
     }
   ]
 }
