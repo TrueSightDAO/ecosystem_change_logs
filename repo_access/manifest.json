@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-19T19:22:25Z",
+  "updated_utc": "2026-12-19T21:19:45Z",
   "entries": [
+    {
+      "id": "repo_access_20261219T211943Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-19T21:19:43Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2069",
+      "detail": "branch=kan-295/unit2-build-krake-ng2 changes=5"
+    },
     {
       "id": "repo_access_20261219T192223Z_agentic-ai-context",
       "timestamp_utc": "2026-12-19T19:22:23Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=779 method=squash"
-    },
-    {
-      "id": "repo_access_20261209T010623Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-09T01:06:23Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=778 method=squash"
     }
   ]
 }
