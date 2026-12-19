@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-17T23:55:42Z",
+  "updated_utc": "2026-12-19T01:35:48Z",
   "entries": [
+    {
+      "id": "repo_access_20261219T013547Z_lineage-assets",
+      "timestamp_utc": "2026-12-19T01:35:47Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024PAULO_20251034__cert.pdf",
+      "detail": "path=certs/2024PAULO_20251034__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261217T235540Z_lineage-assets",
       "timestamp_utc": "2026-12-17T23:55:40Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2041",
       "detail": "branch=docs/growth-model-companion-index changes=1"
-    },
-    {
-      "id": "repo_access_20261208T171749Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-08T17:17:49Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2040",
-      "detail": "branch=docs/growth-model-f5-and-agroverse changes=2"
     }
   ]
 }
