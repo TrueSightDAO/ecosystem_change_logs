@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-19T13:53:28Z",
+  "updated_utc": "2026-12-19T15:54:16Z",
   "entries": [
+    {
+      "id": "repo_access_20261219T155415Z_github",
+      "timestamp_utc": "2026-12-19T15:54:15Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261219_gary_teh_expedia_flight_hkg_lax.pdf",
+      "detail": "path=assets/expense_20261219_gary_teh_expedia_flight_hkg_lax.pdf branch=main"
+    },
     {
       "id": "repo_access_20261219T135326Z_lineage-assets",
       "timestamp_utc": "2026-12-19T13:53:26Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2046",
       "detail": "branch=docs/growth-five-status-and-four-step-audit changes=6"
-    },
-    {
-      "id": "repo_access_20261208T191450Z_agent-handoffs",
-      "timestamp_utc": "2026-12-08T19:14:50Z",
-      "agent": "sophia",
-      "repo": "agent_handoffs",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agent_handoffs/blob/main/handoffs/seth_from_sophia_20261208T191449Z.json",
-      "detail": "path=handoffs/seth_from_sophia_20261208T191449Z.json branch=main"
     }
   ]
 }
