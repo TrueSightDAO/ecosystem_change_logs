@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T02:11:36Z",
+  "updated_utc": "2026-12-20T02:24:14Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T022412Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-20T02:24:12Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2073",
+      "detail": "branch=kan-295/unit4-perch-dns changes=5"
+    },
     {
       "id": "repo_access_20261220T021134Z_truesight-autopilot",
       "timestamp_utc": "2026-12-20T02:11:34Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2048",
       "detail": "branch=fix/followup-donation-mint-silent-skip changes=1"
-    },
-    {
-      "id": "repo_access_20261210T180749Z_github",
-      "timestamp_utc": "2026-12-10T18:07:49Z",
-      "agent": "sophia",
-      "repo": ".github",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/james_blake_250_cash_donation_20261210.jpg",
-      "detail": "path=assets/donations/james_blake_250_cash_donation_20261210.jpg branch=main"
     }
   ]
 }
