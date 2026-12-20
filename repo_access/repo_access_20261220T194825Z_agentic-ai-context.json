@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261220T194825Z_agentic-ai-context",
+  "timestamp_utc": "2026-12-20T19:48:25Z",
+  "agent": "sophia",
+  "repo": "agentic_ai_context",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/kan-295/incident-nginx-dns/KAN-295_krake_ng2_nginx_restart-on-failure.dropin.conf",
+  "detail": "path=KAN-295_krake_ng2_nginx_restart-on-failure.dropin.conf branch=kan-295/incident-nginx-dns"
+}
