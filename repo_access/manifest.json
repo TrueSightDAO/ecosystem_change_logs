@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T19:48:12Z",
+  "updated_utc": "2026-12-20T19:48:27Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T194825Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-20T19:48:25Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/blob/kan-295/incident-nginx-dns/KAN-295_krake_ng2_nginx_restart-on-failure.dropin.conf",
+      "detail": "path=KAN-295_krake_ng2_nginx_restart-on-failure.dropin.conf branch=kan-295/incident-nginx-dns"
+    },
     {
       "id": "repo_access_20261220T194810Z_agentic-ai-context",
       "timestamp_utc": "2026-12-20T19:48:10Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=376 method=squash"
-    },
-    {
-      "id": "repo_access_20261211T040759Z_tokenomics",
-      "timestamp_utc": "2026-12-11T04:07:59Z",
-      "agent": "sophia",
-      "repo": "tokenomics",
-      "action": "upload_file_to_github",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/tokenomics/blob/fix/sunmint-crlf-coordinate-gate/tests/gas/sunmint_coords_gate_test.js",
-      "detail": "path=tests/gas/sunmint_coords_gate_test.js branch=fix/sunmint-crlf-coordinate-gate"
     }
   ]
 }
