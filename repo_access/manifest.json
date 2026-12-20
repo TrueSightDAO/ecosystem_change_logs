@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T00:02:28Z",
+  "updated_utc": "2026-12-20T00:08:21Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T000819Z_lineage-assets",
+      "timestamp_utc": "2026-12-20T00:08:19Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024PAULO_20251028__cert.pdf",
+      "detail": "path=certs/2024PAULO_20251028__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261220T000227Z_truesight-autopilot",
       "timestamp_utc": "2026-12-20T00:02:27Z",
@@ -2187,17 +2198,6 @@
       "repo": "truesight_autopilot",
       "action": "merge_pr",
       "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=781 method=squash"
-    },
-    {
-      "id": "repo_access_20261209T130429Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-09T13:04:29Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=781 method=squash"
