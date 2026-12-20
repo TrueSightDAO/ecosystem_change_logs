@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T02:58:30Z",
+  "updated_utc": "2026-12-20T03:12:53Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T031251Z_lineage-assets",
+      "timestamp_utc": "2026-12-20T03:12:51Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024_20261027_39__cert.pdf",
+      "detail": "path=certs/2024_20261027_39__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261220T025829Z_lineage-assets",
       "timestamp_utc": "2026-12-20T02:58:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/205",
       "detail": "branch=kan-233-background-email-critical-path changes=8"
-    },
-    {
-      "id": "repo_access_20261210T200129Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-10T20:01:29Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2048 method=squash"
     }
   ]
 }
