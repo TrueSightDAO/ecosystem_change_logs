@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T19:48:27Z",
+  "updated_utc": "2026-12-20T21:25:54Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T212552Z_dao-protocol",
+      "timestamp_utc": "2026-12-20T21:25:52Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/228",
+      "detail": "branch=kan281-4-access-audit changes=1"
+    },
     {
       "id": "repo_access_20261220T194825Z_agentic-ai-context",
       "timestamp_utc": "2026-12-20T19:48:25Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2051",
       "detail": "branch=docs/my-trees-cache-in-lineage-assets changes=1"
-    },
-    {
-      "id": "repo_access_20261211T042729Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-11T04:27:29Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=376 method=squash"
     }
   ]
 }
