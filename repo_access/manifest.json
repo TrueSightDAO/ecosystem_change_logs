@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T03:12:53Z",
+  "updated_utc": "2026-12-20T05:19:29Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T051928Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-20T05:19:28Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2075",
+      "detail": "branch=followup/qr-page-guardian-tree-not-rendered changes=1"
+    },
     {
       "id": "repo_access_20261220T031251Z_lineage-assets",
       "timestamp_utc": "2026-12-20T03:12:51Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/tokenomics/pull/671",
       "detail": "branch=fix/sunmint-crlf-coordinate-gate changes=3"
-    },
-    {
-      "id": "repo_access_20261210T205045Z_dao-protocol",
-      "timestamp_utc": "2026-12-10T20:50:45Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/205",
-      "detail": "branch=kan-233-background-email-critical-path changes=8"
     }
   ]
 }
