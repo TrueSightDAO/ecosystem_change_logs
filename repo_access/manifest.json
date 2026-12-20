@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T01:14:35Z",
+  "updated_utc": "2026-12-20T02:11:36Z",
   "entries": [
+    {
+      "id": "repo_access_20261220T021134Z_truesight-autopilot",
+      "timestamp_utc": "2026-12-20T02:11:34Z",
+      "agent": "sophia",
+      "repo": "truesight_autopilot",
+      "action": "merge_pr",
+      "result": "failure",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=813 method=squash"
+    },
     {
       "id": "repo_access_20261220T011433Z_truesight-autopilot",
       "timestamp_utc": "2026-12-20T01:14:33Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/donations/james_blake_250_cash_donation_20261210.jpg",
       "detail": "path=assets/donations/james_blake_250_cash_donation_20261210.jpg branch=main"
-    },
-    {
-      "id": "repo_access_20261209T215056Z_truesight-autopilot",
-      "timestamp_utc": "2026-12-09T21:50:56Z",
-      "agent": "sophia",
-      "repo": "truesight_autopilot",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=787 method=squash"
     }
   ]
 }
