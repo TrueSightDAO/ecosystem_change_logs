@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-21T21:19:26Z",
+  "updated_utc": "2026-12-21T21:19:31Z",
   "entries": [
+    {
+      "id": "repo_access_20261221T211929Z_generated-media-raw",
+      "timestamp_utc": "2026-12-21T21:19:29Z",
+      "agent": "sophia",
+      "repo": "generated-media-raw",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/blob/main/frame_captures/jamie-campfire-agroverse-v3-frame0.jpg",
+      "detail": "path=frame_captures/jamie-campfire-agroverse-v3-frame0.jpg branch=main"
+    },
     {
       "id": "repo_access_20261221T211924Z_generated-media-raw",
       "timestamp_utc": "2026-12-21T21:19:24Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=41 method=squash"
-    },
-    {
-      "id": "repo_access_20261211T220844Z_lineage-assets",
-      "timestamp_utc": "2026-12-11T22:08:44Z",
-      "agent": "sophia",
-      "repo": "lineage-assets",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/pull/41",
-      "detail": "branch=docs/pepper-in-edgar-runbook changes=3"
     }
   ]
 }
