@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-20T21:25:54Z",
+  "updated_utc": "2026-12-21T01:39:26Z",
   "entries": [
+    {
+      "id": "repo_access_20261221T013924Z_generated-media-raw",
+      "timestamp_utc": "2026-12-21T01:39:24Z",
+      "agent": "sophia",
+      "repo": "generated-media-raw",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/generated-media-raw/pull/3",
+      "detail": "branch=archive/jamie-sound-healing-agroverse-v2 changes=2"
+    },
     {
       "id": "repo_access_20261220T212552Z_dao-protocol",
       "timestamp_utc": "2026-12-20T21:25:52Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2051 method=squash"
-    },
-    {
-      "id": "repo_access_20261211T055515Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-11T05:55:15Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2051",
-      "detail": "branch=docs/my-trees-cache-in-lineage-assets changes=1"
     }
   ]
 }
