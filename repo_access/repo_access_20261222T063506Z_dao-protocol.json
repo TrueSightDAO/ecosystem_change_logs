@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261222T063506Z_dao-protocol",
+  "timestamp_utc": "2026-12-22T06:35:06Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "git_push_changes",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/247",
+  "detail": "branch=fix/kan-311-guardian-override-verified-signer changes=13"
+}
