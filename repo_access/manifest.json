@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-22T01:27:15Z",
+  "updated_utc": "2026-12-22T06:35:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261222T063506Z_dao-protocol",
+      "timestamp_utc": "2026-12-22T06:35:06Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/247",
+      "detail": "branch=fix/kan-311-guardian-override-verified-signer changes=13"
+    },
     {
       "id": "repo_access_20261222T012713Z_agentic-ai-context",
       "timestamp_utc": "2026-12-22T01:27:13Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=381 method=squash"
-    },
-    {
-      "id": "repo_access_20261211T223008Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-11T22:30:08Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=380 method=squash"
     }
   ]
 }
