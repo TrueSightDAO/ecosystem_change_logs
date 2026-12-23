@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-23T05:45:31Z",
+  "updated_utc": "2026-12-23T22:02:32Z",
   "entries": [
+    {
+      "id": "repo_access_20261223T220229Z_agentic-ai-context",
+      "timestamp_utc": "2026-12-23T22:02:29Z",
+      "agent": "sophia",
+      "repo": "agentic_ai_context",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2084",
+      "detail": "branch=kan314-lost-goal-complete-cannot-reach-handoff-session changes=1"
+    },
     {
       "id": "repo_access_20261223T054530Z_lineage-assets",
       "timestamp_utc": "2026-12-23T05:45:30Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2053 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T001124Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-12T00:11:24Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2053",
-      "detail": "branch=docs/verify-this-browser-term changes=2"
     }
   ]
 }
