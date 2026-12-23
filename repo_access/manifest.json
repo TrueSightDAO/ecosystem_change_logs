@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-22T06:43:36Z",
+  "updated_utc": "2026-12-23T05:45:26Z",
   "entries": [
+    {
+      "id": "repo_access_20261223T054525Z_lineage-assets",
+      "timestamp_utc": "2026-12-23T05:45:25Z",
+      "agent": "sophia",
+      "repo": "lineage-assets",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/lineage-assets/blob/main/certs/2024PAULO_20251024__cert.pdf",
+      "detail": "path=certs/2024PAULO_20251024__cert.pdf branch=main"
+    },
     {
       "id": "repo_access_20261222T064334Z_dao-protocol",
       "timestamp_utc": "2026-12-22T06:43:34Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2052 method=squash"
-    },
-    {
-      "id": "repo_access_20261211T231459Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-11T23:14:59Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2052",
-      "detail": "branch=followups/ci-no-runner-private-repos changes=1"
     }
   ]
 }
