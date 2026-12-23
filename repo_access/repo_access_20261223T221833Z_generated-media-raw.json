@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261223T221833Z_generated-media-raw",
+  "timestamp_utc": "2026-12-23T22:18:33Z",
+  "agent": "sophia",
+  "repo": "generated-media-raw",
+  "action": "merge_pr",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "",
+  "detail": "pr=6 method=squash"
+}
