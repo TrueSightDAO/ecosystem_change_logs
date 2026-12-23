@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-23T22:02:32Z",
+  "updated_utc": "2026-12-23T22:18:34Z",
   "entries": [
+    {
+      "id": "repo_access_20261223T221833Z_generated-media-raw",
+      "timestamp_utc": "2026-12-23T22:18:33Z",
+      "agent": "sophia",
+      "repo": "generated-media-raw",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=6 method=squash"
+    },
     {
       "id": "repo_access_20261223T220229Z_agentic-ai-context",
       "timestamp_utc": "2026-12-23T22:02:29Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=383 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T001135Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-12T00:11:35Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2053 method=squash"
     }
   ]
 }
