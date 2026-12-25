@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-23T22:18:34Z",
+  "updated_utc": "2026-12-25T08:17:29Z",
   "entries": [
+    {
+      "id": "repo_access_20261225T081727Z_dao-protocol",
+      "timestamp_utc": "2026-12-25T08:17:27Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/279",
+      "detail": "branch=kan319-design-events changes=6"
+    },
     {
       "id": "repo_access_20261223T221833Z_generated-media-raw",
       "timestamp_utc": "2026-12-23T22:18:33Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=384 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T001535Z_agroverse-shop-beta",
-      "timestamp_utc": "2026-12-12T00:15:35Z",
-      "agent": "sophia",
-      "repo": "agroverse_shop_beta",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=383 method=squash"
     }
   ]
 }
