@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-27T14:00:23Z",
+  "updated_utc": "2026-12-27T14:00:30Z",
   "entries": [
+    {
+      "id": "repo_access_20261227T140028Z_dao-protocol",
+      "timestamp_utc": "2026-12-27T14:00:28Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/blob/fix/kan-336-upload-destination-allowlist/tests/test_upload_allowlist.py",
+      "detail": "path=tests/test_upload_allowlist.py branch=fix/kan-336-upload-destination-allowlist"
+    },
     {
       "id": "repo_access_20261227T140021Z_dao-protocol",
       "timestamp_utc": "2026-12-27T14:00:21Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=212 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T030322Z_dao-protocol",
-      "timestamp_utc": "2026-12-12T03:03:22Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/212",
-      "detail": "branch=fix/qr-codes-resolve-columns-by-header-label changes=2"
     }
   ]
 }
