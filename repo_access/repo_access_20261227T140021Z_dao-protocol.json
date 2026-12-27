@@ -1,0 +1,11 @@
+{
+  "id": "repo_access_20261227T140021Z_dao-protocol",
+  "timestamp_utc": "2026-12-27T14:00:21Z",
+  "agent": "sophia",
+  "repo": "dao_protocol",
+  "action": "upload_file_to_github",
+  "result": "success",
+  "mode": "default-allow",
+  "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/blob/fix/kan-336-upload-destination-allowlist/truesight_dao_client/server/services/upload_allowlist.py",
+  "detail": "path=truesight_dao_client/server/services/upload_allowlist.py branch=fix/kan-336-upload-destination-allowlist"
+}
