@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-27T01:40:38Z",
+  "updated_utc": "2026-12-27T02:46:43Z",
   "entries": [
+    {
+      "id": "repo_access_20261227T024641Z_dao-protocol",
+      "timestamp_utc": "2026-12-27T02:46:41Z",
+      "agent": "sophia",
+      "repo": "dao_protocol",
+      "action": "git_push_changes",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/dao_protocol/pull/308",
+      "detail": "branch=fix/kan-336-upload-destination-allowlist changes=16"
+    },
     {
       "id": "repo_access_20261227T014036Z_agroverse-shop-beta",
       "timestamp_utc": "2026-12-27T01:40:36Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=2054 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T003553Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-12T00:35:53Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "git_push_changes",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2054",
-      "detail": "branch=followup/chocolate-phase2-escalate-20261213 changes=2"
     }
   ]
 }
