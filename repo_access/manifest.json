@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-27T02:46:43Z",
+  "updated_utc": "2026-12-27T07:13:08Z",
   "entries": [
+    {
+      "id": "repo_access_20261227T071305Z_generated-media-raw",
+      "timestamp_utc": "2026-12-27T07:13:05Z",
+      "agent": "sophia",
+      "repo": "generated-media-raw",
+      "action": "merge_pr",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "",
+      "detail": "pr=7 method=squash"
+    },
     {
       "id": "repo_access_20261227T024641Z_dao-protocol",
       "timestamp_utc": "2026-12-27T02:46:41Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "",
       "detail": "pr=789 method=squash"
-    },
-    {
-      "id": "repo_access_20261212T003601Z_agentic-ai-context",
-      "timestamp_utc": "2026-12-12T00:36:01Z",
-      "agent": "sophia",
-      "repo": "agentic_ai_context",
-      "action": "merge_pr",
-      "result": "failure",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=2054 method=squash"
     }
   ]
 }
