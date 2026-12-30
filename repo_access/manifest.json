@@ -1,7 +1,18 @@
 {
   "total": 201,
-  "updated_utc": "2026-12-27T14:00:30Z",
+  "updated_utc": "2026-12-30T00:08:05Z",
   "entries": [
+    {
+      "id": "repo_access_20261230T000803Z_github",
+      "timestamp_utc": "2026-12-30T00:08:03Z",
+      "agent": "sophia",
+      "repo": ".github",
+      "action": "upload_file_to_github",
+      "result": "success",
+      "mode": "default-allow",
+      "evidence_url": "https://github.com/TrueSightDAO/.github/blob/main/assets/expense_20261229_gary_teh_loves_travel_stop_quartzsite_gasoline.jpg",
+      "detail": "path=assets/expense_20261229_gary_teh_loves_travel_stop_quartzsite_gasoline.jpg branch=main"
+    },
     {
       "id": "repo_access_20261227T140028Z_dao-protocol",
       "timestamp_utc": "2026-12-27T14:00:28Z",
@@ -2190,17 +2201,6 @@
       "mode": "default-allow",
       "evidence_url": "https://github.com/TrueSightDAO/agentic_ai_context/pull/2055",
       "detail": "branch=design/my-trees-unlinked-and-guardian-lifecycle changes=1"
-    },
-    {
-      "id": "repo_access_20261212T030333Z_dao-protocol",
-      "timestamp_utc": "2026-12-12T03:03:33Z",
-      "agent": "sophia",
-      "repo": "dao_protocol",
-      "action": "merge_pr",
-      "result": "success",
-      "mode": "default-allow",
-      "evidence_url": "",
-      "detail": "pr=212 method=squash"
     }
   ]
 }
