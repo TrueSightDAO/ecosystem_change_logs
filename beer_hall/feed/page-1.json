@@ -1,12 +1,20 @@
 {
   "schema_version": 1,
   "channel": "beer_hall",
-  "generated_at": "2026-12-30T05:24:45Z",
+  "generated_at": "2027-01-01T05:47:49Z",
   "page": 1,
   "page_size": 10,
-  "total": 141,
+  "total": 142,
   "page_count": 15,
   "entries": [
+    {
+      "id": "beer-hall-2027-01-01T054749Z",
+      "posted_at_utc": "2027-01-01T05:47:49Z",
+      "slug": "cert-wording-fix-santos-production-rates",
+      "preview": "*Automated daily digest of the DAO* - **Tree guardianship certificate wording corrected** — the canonical certificate renderer now says \"a tree\" instead of \"a cacao tree,\" bringing certificate language in line with how …",
+      "markdown_path": "beer_hall/entries/beer-hall_2027-01-01T054749Z_cert-wording-fix-santos-production-rates.md",
+      "json_path": "beer_hall/entries/beer-hall_2027-01-01T054749Z_cert-wording-fix-santos-production-rates.json"
+    },
     {
       "id": "beer-hall-2026-12-30T052445Z",
       "posted_at_utc": "2026-12-30T05:24:45Z",
@@ -78,14 +86,6 @@
       "preview": "Automated daily digest of the DAO - **500g Cacao Mass Bar now live in Agroverse shop** — full product page, catalog card, homepage, sitemap, two product photos. - **500g bar attributed to Oscar's farm at $60** — wired i…",
       "markdown_path": "beer_hall/entries/beer-hall_2026-11-07T050354Z_500g-cacao-mass-bar-live.md",
       "json_path": "beer_hall/entries/beer-hall_2026-11-07T050354Z_500g-cacao-mass-bar-live.json"
-    },
-    {
-      "id": "beer-hall-2026-11-05T053944Z",
-      "posted_at_utc": "2026-11-05T05:39:44Z",
-      "slug": "sophia-chat-client-shipped-firewall-guide",
-      "preview": "Automated daily digest of the DAO - **Sophia chat client live at chat.truesight.me** — First-party build + deploy; Gary Teh directed architecture, auth model, iterative UX feedback, and end-to-end UAT. - **Great Firewal…",
-      "markdown_path": "beer_hall/entries/beer-hall_2026-11-05T053944Z_sophia-chat-client-shipped-firewall-guide.md",
-      "json_path": "beer_hall/entries/beer-hall_2026-11-05T053944Z_sophia-chat-client-shipped-firewall-guide.json"
     }
   ]
 }
