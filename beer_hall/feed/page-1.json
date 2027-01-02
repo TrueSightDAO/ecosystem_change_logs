@@ -1,12 +1,20 @@
 {
   "schema_version": 1,
   "channel": "beer_hall",
-  "generated_at": "2027-01-01T05:47:49Z",
+  "generated_at": "2027-01-02T05:14:12Z",
   "page": 1,
   "page_size": 10,
-  "total": 142,
+  "total": 143,
   "page_count": 15,
   "entries": [
+    {
+      "id": "beer-hall-2027-01-02T051412Z",
+      "posted_at_utc": "2027-01-02T05:14:12Z",
+      "slug": "credential-pages-tree-photo-plot-map-link",
+      "preview": "*Automated daily digest of the DAO* - **Guardianship credentials now show the tree's photo** — credential pages render the actual tree photo inside the tree block, giving guardians a visual link to their specific tree a…",
+      "markdown_path": "beer_hall/entries/beer-hall_2027-01-02T051412Z_credential-pages-tree-photo-plot-map-link.md",
+      "json_path": "beer_hall/entries/beer-hall_2027-01-02T051412Z_credential-pages-tree-photo-plot-map-link.json"
+    },
     {
       "id": "beer-hall-2027-01-01T054749Z",
       "posted_at_utc": "2027-01-01T05:47:49Z",
@@ -78,14 +86,6 @@
       "preview": "Automated daily digest of the DAO - **Past Harvests section live on Agroverse shop** — sold-out lots demoted below active inventory; duplicate \"Out of stock\" badge removed, replaced with single \"Sold out\" label. - **Goo…",
       "markdown_path": "beer_hall/entries/beer-hall_2026-11-09T050754Z_past-harvests-merchant-feed-tree-digest.md",
       "json_path": "beer_hall/entries/beer-hall_2026-11-09T050754Z_past-harvests-merchant-feed-tree-digest.json"
-    },
-    {
-      "id": "beer-hall-2026-11-07T050354Z",
-      "posted_at_utc": "2026-11-07T05:03:54Z",
-      "slug": "500g-cacao-mass-bar-live",
-      "preview": "Automated daily digest of the DAO - **500g Cacao Mass Bar now live in Agroverse shop** — full product page, catalog card, homepage, sitemap, two product photos. - **500g bar attributed to Oscar's farm at $60** — wired i…",
-      "markdown_path": "beer_hall/entries/beer-hall_2026-11-07T050354Z_500g-cacao-mass-bar-live.md",
-      "json_path": "beer_hall/entries/beer-hall_2026-11-07T050354Z_500g-cacao-mass-bar-live.json"
     }
   ]
 }
